@@ -1,0 +1,55 @@
+{
+ "version": "26.3",
+ "type": "official dedicated server, new flat world, tick rate 20",
+ "hold_gt_min": 42,
+ "cycles": 4,
+ "tests": [
+  [
+   "repeater",
+   "closed",
+   45
+  ],
+  [
+   "repeater",
+   "open",
+   93
+  ],
+  [
+   "repeater",
+   "closed",
+   45
+  ],
+  [
+   "repeater",
+   "open",
+   93
+  ],
+  [
+   "repeater",
+   "closed",
+   45
+  ],
+  [
+   "repeater",
+   "open",
+   93
+  ],
+  [
+   "repeater",
+   "closed",
+   45
+  ],
+  [
+   "repeater",
+   "open",
+   93
+  ]
+ ],
+ "open_input_toggles_gt": [
+  0,
+  22,
+  31
+ ],
+ "clock": "vanilla tick freeze and tick step",
+ "passed": true
+}

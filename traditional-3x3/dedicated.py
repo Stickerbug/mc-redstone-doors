@@ -15,7 +15,11 @@ def plus(p, q, n=1):
     return tuple(a + n * b for a, b in zip(p, q))
 
 
-def server(d, cycles=3, hold=50, closed_map=None):
+def server(d, cycles=3, hold=50, closed_map=None, open_clicks=()):
+    if len(open_clicks) % 2 or any(
+        t <= s for t, s in zip(open_clicks, (0, *open_clicks))
+    ):
+        raise ValueError("Bad timings")
     base = R / "dedicated"
     if not (base / "eula.txt").exists():
         raise RuntimeError(
@@ -129,6 +133,17 @@ max-players=1
             while tick() - start < n:
                 time.sleep(0.20)
 
+        def advance(n):
+            before = tick()
+            cmds(f"tick step {n}")
+            deadline = time.monotonic() + max(20, n / 5)
+            while (elapsed := tick() - before) < n:
+                if time.monotonic() > deadline:
+                    raise TimeoutError("tick step", n, elapsed)
+                time.sleep(0.10)
+            if elapsed != n:
+                raise ValueError("overshoot", elapsed, n)
+
         def check(points):
             out = cmds(
                 *[
@@ -145,6 +160,10 @@ max-players=1
             print(collect("For help, type")[-1], flush=True)
             cmds("forceload add -16 -16 15 15")
             time.sleep(1)
+            if open_clicks:
+                cmds("tick freeze")
+                result["open_input_toggles_gt"] = [0, *open_clicks]
+                result["clock"] = "vanilla tick freeze and tick step"
             L = lever(d)
             for mode in ["repeater"]:
                 blocks = d.copy()
@@ -158,7 +177,7 @@ max-players=1
                     "fill -13 66 -6 13 96 6 air strict",
                     *[f"setblock {xyz(pt)} {v} strict" for pt, v in blocks.items()],
                 )
-                wait(10)
+                advance(10) if open_clicks else wait(10)
                 check(blocks)
                 for i in range(cycles * 2):
                     closed = i % 2 == 0
@@ -168,7 +187,25 @@ max-players=1
                         + " "
                         + ("redstone_block" if closed else "air")
                     )
-                    wait(hold)
+                    if open_clicks:
+                        last = 0
+                        if not closed:
+                            for t, power_on in zip(
+                                open_clicks,
+                                [True, False] * (len(open_clicks) // 2),
+                                strict=True,
+                            ):
+                                advance(t - last)
+                                cmds(
+                                    "setblock "
+                                    + xyz(power)
+                                    + " "
+                                    + ("redstone_block" if power_on else "air")
+                                )
+                                last = t
+                        advance(hold)
+                    else:
+                        wait(hold)
                     req = {p: "quartz_block" if closed else "air" for p in opening}
                     if closed and closed_map:
                         req.update(

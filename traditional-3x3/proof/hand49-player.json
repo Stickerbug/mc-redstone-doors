@@ -1,0 +1,392 @@
+{
+ "version": "26.3",
+ "mode": "ServerPlayer survival, empty hand clicks. One toggle to close, three to open.",
+ "observations": [
+  {
+   "type": "close",
+   "clicks": [
+    {
+     "ok": true,
+     "clear": true,
+     "hit": "1, 85, 0",
+     "distance": 2.8337780855661836,
+     "consumed": true
+    }
+   ],
+   "walks": [
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": -0.30000001192092896,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 0,
+     "direction": 1,
+     "speed": 0.155,
+     "crossed": false
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": -0.30000001192092896,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 0,
+     "direction": 1,
+     "speed": 0.21,
+     "crossed": false
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": -0.30000001192092896,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 1,
+     "direction": 1,
+     "speed": 0.155,
+     "crossed": false
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": -0.30000001192092896,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 1,
+     "direction": 1,
+     "speed": 0.21,
+     "crossed": false
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": -0.30000001192092896,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 2,
+     "direction": 1,
+     "speed": 0.155,
+     "crossed": false
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": -0.30000001192092896,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 2,
+     "direction": 1,
+     "speed": 0.21,
+     "crossed": false
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": 1.300000011920929,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 0,
+     "direction": -1,
+     "speed": 0.155,
+     "crossed": false
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": 1.300000011920929,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 0,
+     "direction": -1,
+     "speed": 0.21,
+     "crossed": false
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": 1.300000011920929,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 1,
+     "direction": -1,
+     "speed": 0.155,
+     "crossed": false
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": 1.300000011920929,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 1,
+     "direction": -1,
+     "speed": 0.21,
+     "crossed": false
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": 1.300000011920929,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 2,
+     "direction": -1,
+     "speed": 0.155,
+     "crossed": false
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": 1.300000011920929,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 2,
+     "direction": -1,
+     "speed": 0.21,
+     "crossed": false
+    }
+   ]
+  },
+  {
+   "type": "open",
+   "clicks": [
+    {
+     "ok": true,
+     "clear": true,
+     "hit": "1, 85, 0",
+     "distance": 2.8337780855661836,
+     "consumed": true
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "hit": "1, 85, 0",
+     "distance": 2.8337780855661836,
+     "consumed": true
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "hit": "1, 85, 0",
+     "distance": 2.8337780855661836,
+     "consumed": true
+    }
+   ],
+   "walks": [
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": 2.959999999999999,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 0,
+     "direction": 1,
+     "speed": 0.155,
+     "crossed": true
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": 4.72,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 0,
+     "direction": 1,
+     "speed": 0.21,
+     "crossed": true
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": 2.959999999999999,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 1,
+     "direction": 1,
+     "speed": 0.155,
+     "crossed": true
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": 4.72,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 1,
+     "direction": 1,
+     "speed": 0.21,
+     "crossed": true
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": 2.959999999999999,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 2,
+     "direction": 1,
+     "speed": 0.155,
+     "crossed": true
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": 4.72,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 2,
+     "direction": 1,
+     "speed": 0.21,
+     "crossed": true
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": -1.9599999999999993,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 0,
+     "direction": -1,
+     "speed": 0.155,
+     "crossed": true
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": -3.7199999999999993,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 0,
+     "direction": -1,
+     "speed": 0.21,
+     "crossed": true
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": -1.9599999999999993,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 1,
+     "direction": -1,
+     "speed": 0.155,
+     "crossed": true
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": -3.7199999999999993,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 1,
+     "direction": -1,
+     "speed": 0.21,
+     "crossed": true
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": -1.9599999999999993,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 2,
+     "direction": -1,
+     "speed": 0.155,
+     "crossed": true
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "end_z": -3.7199999999999993,
+     "low_y": 80.0,
+     "high_y": 80.0,
+     "x": 2,
+     "direction": -1,
+     "speed": 0.21,
+     "crossed": true
+    }
+   ]
+  },
+  {
+   "type": "close",
+   "clicks": [
+    {
+     "ok": true,
+     "clear": true,
+     "hit": "1, 85, 0",
+     "distance": 2.8337780855661836,
+     "consumed": true
+    }
+   ],
+   "walks": []
+  },
+  {
+   "type": "open",
+   "clicks": [
+    {
+     "ok": true,
+     "clear": true,
+     "hit": "1, 85, 0",
+     "distance": 2.8337780855661836,
+     "consumed": true
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "hit": "1, 85, 0",
+     "distance": 2.8337780855661836,
+     "consumed": true
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "hit": "1, 85, 0",
+     "distance": 2.8337780855661836,
+     "consumed": true
+    }
+   ],
+   "walks": []
+  },
+  {
+   "type": "close",
+   "clicks": [
+    {
+     "ok": true,
+     "clear": true,
+     "hit": "1, 85, 0",
+     "distance": 2.8337780855661836,
+     "consumed": true
+    }
+   ],
+   "walks": []
+  },
+  {
+   "type": "open",
+   "clicks": [
+    {
+     "ok": true,
+     "clear": true,
+     "hit": "1, 85, 0",
+     "distance": 2.8337780855661836,
+     "consumed": true
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "hit": "1, 85, 0",
+     "distance": 2.8337780855661836,
+     "consumed": true
+    },
+    {
+     "ok": true,
+     "clear": true,
+     "hit": "1, 85, 0",
+     "distance": 2.8337780855661836,
+     "consumed": true
+    }
+   ],
+   "walks": []
+  }
+ ]
+}

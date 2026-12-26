@@ -1,0 +1,1364 @@
+{
+ "version": {
+  "event": "ready",
+  "version": "26.3"
+ },
+ "actions": [
+  [
+   {
+    "do": "place",
+    "pos": [
+     3,
+     78,
+     0
+    ],
+    "state": "observer[facing=down,powered=false]"
+   },
+   {
+    "scaffold": "3 77 0",
+    "scaffold_ticks": [
+     4,
+     4
+    ],
+    "yaw": 0.0,
+    "pitch": 90.0,
+    "sneak": false,
+    "hit_pos": [
+     3,
+     77,
+     0
+    ],
+    "hit_face": "up",
+    "hit_loc": [
+     3.5,
+     78.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:observer[facing=down,powered=false]",
+    "supported": false,
+    "click": "put a temporary dirt block at 3 77 0, click its up face, looking down, then break the dirt",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     -2,
+     83,
+     0
+    ],
+    "state": "observer[facing=up,powered=false]"
+   },
+   {
+    "scaffold": "-2 83 -1",
+    "scaffold_ticks": [
+     4,
+     4
+    ],
+    "yaw": 180.0,
+    "pitch": -60.0,
+    "sneak": false,
+    "hit_pos": [
+     -2,
+     83,
+     -1
+    ],
+    "hit_face": "south",
+    "hit_loc": [
+     -1.5,
+     83.5,
+     0.0
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:observer[facing=up,powered=false]",
+    "supported": false,
+    "click": "put a temporary dirt block at -2 83 -1, click its south face, facing north looking up 60, then break the dirt",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     -2,
+     84,
+     0
+    ],
+    "state": "repeater[delay=2,facing=east,locked=false,powered=false]"
+   },
+   {
+    "yaw": 90.0,
+    "pitch": 90.0,
+    "sneak": false,
+    "hit_pos": [
+     -2,
+     83,
+     0
+    ],
+    "hit_face": "up",
+    "hit_loc": [
+     -1.5,
+     84.0,
+     0.5
+    ],
+    "click_ticks": [
+     4
+    ],
+    "ok": true,
+    "placed": "minecraft:repeater[delay=2,facing=east,locked=false,powered=false]",
+    "supported": true,
+    "click": "click the up face of -2 83 0, looking down",
+    "clicks": 1,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     -2,
+     80,
+     0
+    ],
+    "state": "sticky_piston[extended=false,facing=east]"
+   },
+   {
+    "scaffold": "-2 79 0",
+    "scaffold_ticks": [
+     4,
+     4
+    ],
+    "yaw": 90.0,
+    "pitch": 30.0,
+    "sneak": false,
+    "hit_pos": [
+     -2,
+     79,
+     0
+    ],
+    "hit_face": "up",
+    "hit_loc": [
+     -1.5,
+     80.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:sticky_piston[extended=false,facing=east]",
+    "supported": false,
+    "click": "put a temporary dirt block at -2 79 0, click its up face, facing west looking down 30, then break the dirt",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     -2,
+     81,
+     0
+    ],
+    "state": "sticky_piston[extended=false,facing=east]"
+   },
+   {
+    "yaw": 90.0,
+    "pitch": 30.0,
+    "sneak": false,
+    "hit_pos": [
+     -2,
+     80,
+     0
+    ],
+    "hit_face": "up",
+    "hit_loc": [
+     -1.5,
+     81.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:sticky_piston[extended=false,facing=east]",
+    "supported": true,
+    "click": "click the up face of -2 80 0, facing west looking down 30",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     -1,
+     79,
+     0
+    ],
+    "state": "piston[extended=false,facing=east]"
+   },
+   {
+    "scaffold": "-1 78 0",
+    "scaffold_ticks": [
+     4,
+     4
+    ],
+    "yaw": 90.0,
+    "pitch": 30.0,
+    "sneak": false,
+    "hit_pos": [
+     -1,
+     78,
+     0
+    ],
+    "hit_face": "up",
+    "hit_loc": [
+     -0.5,
+     79.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:piston[extended=false,facing=east]",
+    "supported": false,
+    "click": "put a temporary dirt block at -1 78 0, click its up face, facing west looking down 30, then break the dirt",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     0,
+     79,
+     0
+    ],
+    "state": "sticky_piston[extended=false,facing=up]"
+   },
+   {
+    "yaw": 90.0,
+    "pitch": 60.0,
+    "sneak": false,
+    "hit_pos": [
+     -1,
+     79,
+     0
+    ],
+    "hit_face": "east",
+    "hit_loc": [
+     0.0,
+     79.5,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:sticky_piston[extended=false,facing=up]",
+    "supported": true,
+    "click": "click the east face of -1 79 0, facing west looking down 60",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     0,
+     84,
+     0
+    ],
+    "state": "sticky_piston[extended=false,facing=down]"
+   },
+   {
+    "scaffold": "0 84 -1",
+    "scaffold_ticks": [
+     4,
+     4
+    ],
+    "yaw": 180.0,
+    "pitch": -60.0,
+    "sneak": false,
+    "hit_pos": [
+     0,
+     84,
+     -1
+    ],
+    "hit_face": "south",
+    "hit_loc": [
+     0.5,
+     84.5,
+     0.0
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:sticky_piston[extended=false,facing=down]",
+    "supported": false,
+    "click": "put a temporary dirt block at 0 84 -1, click its south face, facing north looking up 60, then break the dirt",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     1,
+     78,
+     0
+    ],
+    "state": "sticky_piston[extended=false,facing=up]"
+   },
+   {
+    "scaffold": "1 77 0",
+    "scaffold_ticks": [
+     4,
+     4
+    ],
+    "yaw": 0.0,
+    "pitch": 90.0,
+    "sneak": false,
+    "hit_pos": [
+     1,
+     77,
+     0
+    ],
+    "hit_face": "up",
+    "hit_loc": [
+     1.5,
+     78.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:sticky_piston[extended=false,facing=up]",
+    "supported": false,
+    "click": "put a temporary dirt block at 1 77 0, click its up face, looking down, then break the dirt",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     1,
+     84,
+     0
+    ],
+    "state": "sticky_piston[extended=false,facing=down]"
+   },
+   {
+    "yaw": 90.0,
+    "pitch": -60.0,
+    "sneak": false,
+    "hit_pos": [
+     0,
+     84,
+     0
+    ],
+    "hit_face": "east",
+    "hit_loc": [
+     1.0,
+     84.5,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:sticky_piston[extended=false,facing=down]",
+    "supported": true,
+    "click": "click the east face of 0 84 0, facing west looking up 60",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     2,
+     84,
+     0
+    ],
+    "state": "sticky_piston[extended=false,facing=down]"
+   },
+   {
+    "yaw": 90.0,
+    "pitch": -60.0,
+    "sneak": false,
+    "hit_pos": [
+     1,
+     84,
+     0
+    ],
+    "hit_face": "east",
+    "hit_loc": [
+     2.0,
+     84.5,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:sticky_piston[extended=false,facing=down]",
+    "supported": true,
+    "click": "click the east face of 1 84 0, facing west looking up 60",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     3,
+     79,
+     0
+    ],
+    "state": "sticky_piston[extended=false,facing=west]"
+   },
+   {
+    "yaw": 270.0,
+    "pitch": 30.0,
+    "sneak": false,
+    "hit_pos": [
+     3,
+     78,
+     0
+    ],
+    "hit_face": "up",
+    "hit_loc": [
+     3.5,
+     79.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:sticky_piston[extended=false,facing=west]",
+    "supported": true,
+    "click": "click the up face of 3 78 0, facing east looking down 30",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     4,
+     78,
+     0
+    ],
+    "state": "sticky_piston[extended=false,facing=west]"
+   },
+   {
+    "scaffold": "5 78 0",
+    "scaffold_ticks": [
+     4,
+     4
+    ],
+    "yaw": 270.0,
+    "pitch": 30.0,
+    "sneak": false,
+    "hit_pos": [
+     5,
+     78,
+     0
+    ],
+    "hit_face": "west",
+    "hit_loc": [
+     5.0,
+     78.5,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:sticky_piston[extended=false,facing=west]",
+    "supported": false,
+    "click": "put a temporary dirt block at 5 78 0, click its west face, facing east looking down 30, then break the dirt",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     4,
+     80,
+     0
+    ],
+    "state": "sticky_piston[extended=false,facing=west]"
+   },
+   {
+    "scaffold": "4 79 0",
+    "scaffold_ticks": [
+     4,
+     4
+    ],
+    "yaw": 270.0,
+    "pitch": 30.0,
+    "sneak": false,
+    "hit_pos": [
+     4,
+     79,
+     0
+    ],
+    "hit_face": "up",
+    "hit_loc": [
+     4.5,
+     80.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:sticky_piston[extended=false,facing=west]",
+    "supported": false,
+    "click": "put a temporary dirt block at 4 79 0, click its up face, facing east looking down 30, then break the dirt",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     4,
+     81,
+     0
+    ],
+    "state": "sticky_piston[extended=false,facing=west]"
+   },
+   {
+    "yaw": 270.0,
+    "pitch": 30.0,
+    "sneak": false,
+    "hit_pos": [
+     4,
+     80,
+     0
+    ],
+    "hit_face": "up",
+    "hit_loc": [
+     4.5,
+     81.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:sticky_piston[extended=false,facing=west]",
+    "supported": true,
+    "click": "click the up face of 4 80 0, facing east looking down 30",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     -1,
+     80,
+     0
+    ],
+    "state": "quartz_block"
+   },
+   {
+    "yaw": 0.0,
+    "pitch": 90.0,
+    "sneak": false,
+    "hit_pos": [
+     -1,
+     79,
+     0
+    ],
+    "hit_face": "up",
+    "hit_loc": [
+     -0.5,
+     80.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:quartz_block",
+    "supported": true,
+    "click": "click the up face of -1 79 0, looking down",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     -1,
+     81,
+     0
+    ],
+    "state": "quartz_block"
+   },
+   {
+    "yaw": 0.0,
+    "pitch": 90.0,
+    "sneak": false,
+    "hit_pos": [
+     -1,
+     80,
+     0
+    ],
+    "hit_face": "up",
+    "hit_loc": [
+     -0.5,
+     81.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:quartz_block",
+    "supported": true,
+    "click": "click the up face of -1 80 0, looking down",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     0,
+     78,
+     0
+    ],
+    "state": "quartz_block"
+   },
+   {
+    "yaw": 0.0,
+    "pitch": -90.0,
+    "sneak": false,
+    "hit_pos": [
+     0,
+     79,
+     0
+    ],
+    "hit_face": "down",
+    "hit_loc": [
+     0.5,
+     79.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:quartz_block",
+    "supported": true,
+    "click": "click the down face of 0 79 0, looking up",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     0,
+     83,
+     0
+    ],
+    "state": "quartz_block"
+   },
+   {
+    "yaw": 0.0,
+    "pitch": -90.0,
+    "sneak": false,
+    "hit_pos": [
+     0,
+     84,
+     0
+    ],
+    "hit_face": "down",
+    "hit_loc": [
+     0.5,
+     84.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:quartz_block",
+    "supported": true,
+    "click": "click the down face of 0 84 0, looking up",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     1,
+     79,
+     0
+    ],
+    "state": "quartz_block"
+   },
+   {
+    "yaw": 0.0,
+    "pitch": 90.0,
+    "sneak": false,
+    "hit_pos": [
+     1,
+     78,
+     0
+    ],
+    "hit_face": "up",
+    "hit_loc": [
+     1.5,
+     79.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:quartz_block",
+    "supported": true,
+    "click": "click the up face of 1 78 0, looking down",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     1,
+     83,
+     0
+    ],
+    "state": "quartz_block"
+   },
+   {
+    "yaw": 0.0,
+    "pitch": -90.0,
+    "sneak": false,
+    "hit_pos": [
+     1,
+     84,
+     0
+    ],
+    "hit_face": "down",
+    "hit_loc": [
+     1.5,
+     84.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:quartz_block",
+    "supported": true,
+    "click": "click the down face of 1 84 0, looking up",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     2,
+     79,
+     0
+    ],
+    "state": "quartz_block"
+   },
+   {
+    "yaw": 340.0,
+    "pitch": 0.0,
+    "sneak": false,
+    "hit_pos": [
+     3,
+     79,
+     0
+    ],
+    "hit_face": "west",
+    "hit_loc": [
+     3.0,
+     79.5,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:quartz_block",
+    "supported": true,
+    "click": "click the west face of 3 79 0, facing south (20 degrees toward east)",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     2,
+     83,
+     0
+    ],
+    "state": "quartz_block"
+   },
+   {
+    "yaw": 0.0,
+    "pitch": -90.0,
+    "sneak": false,
+    "hit_pos": [
+     2,
+     84,
+     0
+    ],
+    "hit_face": "down",
+    "hit_loc": [
+     2.5,
+     84.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:quartz_block",
+    "supported": true,
+    "click": "click the down face of 2 84 0, looking up",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     3,
+     80,
+     0
+    ],
+    "state": "quartz_block"
+   },
+   {
+    "yaw": 0.0,
+    "pitch": 90.0,
+    "sneak": false,
+    "hit_pos": [
+     3,
+     79,
+     0
+    ],
+    "hit_face": "up",
+    "hit_loc": [
+     3.5,
+     80.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:quartz_block",
+    "supported": true,
+    "click": "click the up face of 3 79 0, looking down",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     3,
+     81,
+     0
+    ],
+    "state": "quartz_block"
+   },
+   {
+    "yaw": 0.0,
+    "pitch": 90.0,
+    "sneak": false,
+    "hit_pos": [
+     3,
+     80,
+     0
+    ],
+    "hit_face": "up",
+    "hit_loc": [
+     3.5,
+     81.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:quartz_block",
+    "supported": true,
+    "click": "click the up face of 3 80 0, looking down",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     -2,
+     78,
+     0
+    ],
+    "state": "redstone_lamp[lit=false]"
+   },
+   {
+    "scaffold": "-2 77 0",
+    "scaffold_ticks": [
+     4,
+     4
+    ],
+    "yaw": 0.0,
+    "pitch": 90.0,
+    "sneak": false,
+    "hit_pos": [
+     -2,
+     77,
+     0
+    ],
+    "hit_face": "up",
+    "hit_loc": [
+     -1.5,
+     78.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:redstone_lamp[lit=false]",
+    "supported": false,
+    "click": "put a temporary dirt block at -2 77 0, click its up face, looking down, then break the dirt",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     -2,
+     82,
+     0
+    ],
+    "state": "redstone_lamp[lit=false]"
+   },
+   {
+    "yaw": 0.0,
+    "pitch": -30.0,
+    "sneak": false,
+    "hit_pos": [
+     -2,
+     83,
+     0
+    ],
+    "hit_face": "down",
+    "hit_loc": [
+     -1.5,
+     83.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:redstone_lamp[lit=false]",
+    "supported": true,
+    "click": "click the down face of -2 83 0, facing south looking up 30",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     3,
+     83,
+     0
+    ],
+    "state": "iron_bars[east=true,north=false,south=false,waterlogged=false,west=true]"
+   },
+   {
+    "yaw": 90.0,
+    "pitch": 0.0,
+    "sneak": false,
+    "hit_pos": [
+     2,
+     83,
+     0
+    ],
+    "hit_face": "east",
+    "hit_loc": [
+     3.0,
+     83.5,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:iron_bars[east=false,north=false,south=false,waterlogged=false,west=true]",
+    "supported": true,
+    "click": "click the east face of 2 83 0, facing west",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     -2,
+     79,
+     0
+    ],
+    "state": "observer[facing=up,powered=false]"
+   },
+   {
+    "yaw": 0.0,
+    "pitch": -60.0,
+    "sneak": false,
+    "hit_pos": [
+     -2,
+     80,
+     0
+    ],
+    "hit_face": "down",
+    "hit_loc": [
+     -1.5,
+     80.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:observer[facing=up,powered=false]",
+    "supported": true,
+    "click": "click the down face of -2 80 0, facing south looking up 60",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     -1,
+     78,
+     0
+    ],
+    "state": "observer[facing=west,powered=false]"
+   },
+   {
+    "yaw": 90.0,
+    "pitch": -30.0,
+    "sneak": false,
+    "hit_pos": [
+     -2,
+     78,
+     0
+    ],
+    "hit_face": "east",
+    "hit_loc": [
+     -1.0,
+     78.5,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:observer[facing=west,powered=false]",
+    "supported": true,
+    "click": "click the east face of -2 78 0, facing west looking up 30",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     -1,
+     83,
+     0
+    ],
+    "state": "observer[facing=east,powered=false]"
+   },
+   {
+    "yaw": 270.0,
+    "pitch": 30.0,
+    "sneak": false,
+    "hit_pos": [
+     0,
+     83,
+     0
+    ],
+    "hit_face": "west",
+    "hit_loc": [
+     0.0,
+     83.5,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:observer[facing=east,powered=false]",
+    "supported": true,
+    "click": "click the west face of 0 83 0, facing east looking down 30",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     -1,
+     84,
+     0
+    ],
+    "state": "observer[facing=east,powered=false]"
+   },
+   {
+    "yaw": 270.0,
+    "pitch": 30.0,
+    "sneak": false,
+    "hit_pos": [
+     0,
+     84,
+     0
+    ],
+    "hit_face": "west",
+    "hit_loc": [
+     0.0,
+     84.5,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:observer[facing=east,powered=false]",
+    "supported": true,
+    "click": "click the west face of 0 84 0, facing east looking down 30",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     4,
+     79,
+     0
+    ],
+    "state": "observer[facing=up,powered=false]"
+   },
+   {
+    "yaw": 0.0,
+    "pitch": -60.0,
+    "sneak": false,
+    "hit_pos": [
+     4,
+     80,
+     0
+    ],
+    "hit_face": "down",
+    "hit_loc": [
+     4.5,
+     80.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:observer[facing=up,powered=false]",
+    "supported": true,
+    "click": "click the down face of 4 80 0, facing south looking up 60",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     4,
+     83,
+     0
+    ],
+    "state": "observer[facing=west,powered=false]"
+   },
+   {
+    "yaw": 90.0,
+    "pitch": 0.0,
+    "sneak": false,
+    "hit_pos": [
+     3,
+     83,
+     0
+    ],
+    "hit_face": "east",
+    "hit_loc": [
+     4.0,
+     83.5,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:observer[facing=west,powered=false]",
+    "supported": true,
+    "click": "click the east face of 3 83 0, facing west",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     -1,
+     82,
+     0
+    ],
+    "state": "observer[facing=up,powered=false]"
+   },
+   {
+    "yaw": 0.0,
+    "pitch": -60.0,
+    "sneak": false,
+    "hit_pos": [
+     -1,
+     83,
+     0
+    ],
+    "hit_face": "down",
+    "hit_loc": [
+     -0.5,
+     83.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:observer[facing=up,powered=false]",
+    "supported": true,
+    "click": "click the down face of -1 83 0, facing south looking up 60",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     4,
+     82,
+     0
+    ],
+    "state": "observer[facing=up,powered=false]"
+   },
+   {
+    "yaw": 0.0,
+    "pitch": -60.0,
+    "sneak": false,
+    "hit_pos": [
+     4,
+     83,
+     0
+    ],
+    "hit_face": "down",
+    "hit_loc": [
+     4.5,
+     83.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:observer[facing=up,powered=false]",
+    "supported": true,
+    "click": "click the down face of 4 83 0, facing south looking up 60",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ],
+  [
+   {
+    "do": "place",
+    "pos": [
+     1,
+     85,
+     0
+    ],
+    "state": "lever[face=floor,facing=east,powered=false]"
+   },
+   {
+    "yaw": 270.0,
+    "pitch": 90.0,
+    "sneak": false,
+    "hit_pos": [
+     1,
+     84,
+     0
+    ],
+    "hit_face": "up",
+    "hit_loc": [
+     1.5,
+     85.0,
+     0.5
+    ],
+    "click_ticks": [],
+    "ok": true,
+    "placed": "minecraft:lever[face=floor,facing=east,powered=false]",
+    "supported": true,
+    "click": "click the up face of 1 84 0, looking down",
+    "clicks": 0,
+    "ticks": 4,
+    "idle": true
+   }
+  ]
+ ],
+ "idle_gt": [
+  27,
+  58,
+  27,
+  58,
+  27,
+  58,
+  27,
+  58
+ ],
+ "reload_before": [
+  1,
+  2
+ ]
+}

@@ -88,3 +88,39 @@ if __name__ == "__main__":
         )
         assert i["volume_model"][3] == {"q35": 35, "a3s": 42, "n48": 48}[i["name"]]
     print("12 mechanical test records OK (independent input only)")
+    import hand49, testpack
+
+    hand49.check_projection()
+    hand = data("proof/hand49.json")
+    assert hand["closing_gt"] == [0] and hand["opening_gt"] == [0, *hand49.timing]
+    assert hand["cycles"] == 10 and len(hand["cases"]) == 72
+    for a in hand["cases"]:
+        assert len(a["steps"]) == 20
+        assert all(v[1:5] == [0, 0, 0, True] for v in a["steps"])
+    assert data("proof/hand49-stock.json")["cycles"] == 4
+    print("49 manual multi-click experiment, 720 cycles recorded")
+    for name, (ports, cl, op) in testpack.TESTS.items():
+        assert cl or op
+        d = load("results/test-" + name + ".json")
+        assert not (opening & d.keys())
+        assert not any(v.startswith(("slime_block", "honey_block")) for v in d.values())
+        doc = data("proof/test-" + name + ".json")
+        assert doc["program"] == [cl, op]
+        live = {a[0].upper() for a in (cl + " " + op).split()}
+        assert doc["ports"] == {x: list(ports[x]) for x in live}
+        size = [int(k) for k in name.partition("-")[0].split("x")] + [1]
+        assert len(doc["samples"]) == 32
+        assert {(r["turn"], tuple(r["origin"])) for r in doc["samples"]} == {
+            (t, origin) for t in range(4) for origin in hand49.sites
+        }
+        cycles = 10 if name == "7x7-sensor" else 4
+        for r in doc["samples"]:
+            assert r["mechanism_bounds"][2:] == [size, size[0] * size[1]]
+            assert len(r["runs"]) == 2 * cycles
+            assert all(a[2:] == [0, 0, 0, True] and 0 < a[1] <= a[0] for a in r["runs"])
+        print(name, "fixture OK,", cycles * len(doc["samples"]), "cycles with additional inputs")
+    timed = data("proof/test-7x7-sensor-delay.json")
+    base_doc = data("proof/test-7x7-sensor.json")
+    assert timed["target"] == [-2, 4, 0]
+    assert timed["samples"] == base_doc["samples"]
+    print("Delay changes and shape updates gave matching results")
