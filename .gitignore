@@ -1,0 +1,10 @@
+.runtime/
+work/
+target/
+__pycache__/
+*.pyc
+*.tmp
+eula.txt
+*.jar
+*.log
+/traditional-3x3/ref/rs/

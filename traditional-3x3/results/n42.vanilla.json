@@ -1,0 +1,59 @@
+{
+ "version": "26.3",
+ "type": "official dedicated server, new flat world, tick rate 20",
+ "hold_gt_min": 50,
+ "cycles": 5,
+ "tests": [
+  [
+   "repeater",
+   "closed",
+   50
+  ],
+  [
+   "repeater",
+   "open",
+   98
+  ],
+  [
+   "repeater",
+   "closed",
+   50
+  ],
+  [
+   "repeater",
+   "open",
+   98
+  ],
+  [
+   "repeater",
+   "closed",
+   50
+  ],
+  [
+   "repeater",
+   "open",
+   98
+  ],
+  [
+   "repeater",
+   "closed",
+   50
+  ],
+  [
+   "repeater",
+   "open",
+   98
+  ],
+  [
+   "repeater",
+   "closed",
+   50
+  ],
+  [
+   "repeater",
+   "open",
+   98
+  ]
+ ],
+ "passed": true
+}

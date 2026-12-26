@@ -1,0 +1,8 @@
+Java 1.21.1 <.^^Iu lever. Close from open. Restore displaced bottom blocks manually, then test opening.
+ready 4
+fail 0 ('<.^^Iu', 'F', 0) [(1, -1), (1, 0)]
+fail 0 ('<.^^Iu', 'F', 1) [(1, -1), (1, 0)]
+fail 0 ('<.^^Iu', 'F', 2) [(1, -1), (1, 0)]
+fail 0 ('<.^^Iu', 'F', 3) [(1, -1), (1, 0)]
+after manual correction 0 4 [('<.^^Iu', 'F', 0), ('<.^^Iu', 'F', 1), ('<.^^Iu', 'F', 2), ('<.^^Iu', 'F', 3)]
+open pass 1 4 [('<.^^Iu', 'F', 0), ('<.^^Iu', 'F', 1), ('<.^^Iu', 'F', 2), ('<.^^Iu', 'F', 3)]

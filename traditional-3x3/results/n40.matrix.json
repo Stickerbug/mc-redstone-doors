@@ -1,0 +1,799 @@
+{
+ "tests": 72,
+ "cycles_each": 2,
+ "passed": 72,
+ "rows": [
+  {
+   "rotation": 0,
+   "input": "lever",
+   "offset": [
+    0,
+    80,
+    0
+   ],
+   "result": "pass",
+   "reload": true
+  },
+  {
+   "rotation": 0,
+   "input": "lever",
+   "offset": [
+    -5,
+    -59,
+    -4
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 0,
+   "input": "lever",
+   "offset": [
+    -2,
+    310,
+    2
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 0,
+   "input": "lever",
+   "offset": [
+    6,
+    20,
+    4
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 0,
+   "input": "lever",
+   "offset": [
+    8,
+    221,
+    -3
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 0,
+   "input": "lever",
+   "offset": [
+    -3,
+    0,
+    0
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 0,
+   "input": "lever",
+   "offset": [
+    -1,
+    192,
+    0
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 0,
+   "input": "lever",
+   "offset": [
+    0,
+    60,
+    -1
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 0,
+   "input": "lever",
+   "offset": [
+    1,
+    120,
+    1
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 0,
+   "input": "repeater",
+   "offset": [
+    0,
+    80,
+    0
+   ],
+   "result": "pass",
+   "reload": true
+  },
+  {
+   "rotation": 0,
+   "input": "repeater",
+   "offset": [
+    -5,
+    -59,
+    -4
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 0,
+   "input": "repeater",
+   "offset": [
+    -2,
+    310,
+    2
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 0,
+   "input": "repeater",
+   "offset": [
+    6,
+    20,
+    4
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 0,
+   "input": "repeater",
+   "offset": [
+    8,
+    221,
+    -3
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 0,
+   "input": "repeater",
+   "offset": [
+    -3,
+    0,
+    0
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 0,
+   "input": "repeater",
+   "offset": [
+    -1,
+    192,
+    0
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 0,
+   "input": "repeater",
+   "offset": [
+    0,
+    60,
+    -1
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 0,
+   "input": "repeater",
+   "offset": [
+    1,
+    120,
+    1
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 90,
+   "input": "lever",
+   "offset": [
+    0,
+    80,
+    0
+   ],
+   "result": "pass",
+   "reload": true
+  },
+  {
+   "rotation": 90,
+   "input": "lever",
+   "offset": [
+    -5,
+    -59,
+    -4
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 90,
+   "input": "lever",
+   "offset": [
+    -2,
+    310,
+    2
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 90,
+   "input": "lever",
+   "offset": [
+    6,
+    20,
+    4
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 90,
+   "input": "lever",
+   "offset": [
+    8,
+    221,
+    -3
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 90,
+   "input": "lever",
+   "offset": [
+    -3,
+    0,
+    0
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 90,
+   "input": "lever",
+   "offset": [
+    -1,
+    192,
+    0
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 90,
+   "input": "lever",
+   "offset": [
+    0,
+    60,
+    -1
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 90,
+   "input": "lever",
+   "offset": [
+    1,
+    120,
+    1
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 90,
+   "input": "repeater",
+   "offset": [
+    0,
+    80,
+    0
+   ],
+   "result": "pass",
+   "reload": true
+  },
+  {
+   "rotation": 90,
+   "input": "repeater",
+   "offset": [
+    -5,
+    -59,
+    -4
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 90,
+   "input": "repeater",
+   "offset": [
+    -2,
+    310,
+    2
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 90,
+   "input": "repeater",
+   "offset": [
+    6,
+    20,
+    4
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 90,
+   "input": "repeater",
+   "offset": [
+    8,
+    221,
+    -3
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 90,
+   "input": "repeater",
+   "offset": [
+    -3,
+    0,
+    0
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 90,
+   "input": "repeater",
+   "offset": [
+    -1,
+    192,
+    0
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 90,
+   "input": "repeater",
+   "offset": [
+    0,
+    60,
+    -1
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 90,
+   "input": "repeater",
+   "offset": [
+    1,
+    120,
+    1
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 180,
+   "input": "lever",
+   "offset": [
+    0,
+    80,
+    0
+   ],
+   "result": "pass",
+   "reload": true
+  },
+  {
+   "rotation": 180,
+   "input": "lever",
+   "offset": [
+    -5,
+    -59,
+    -4
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 180,
+   "input": "lever",
+   "offset": [
+    -2,
+    310,
+    2
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 180,
+   "input": "lever",
+   "offset": [
+    6,
+    20,
+    4
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 180,
+   "input": "lever",
+   "offset": [
+    8,
+    221,
+    -3
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 180,
+   "input": "lever",
+   "offset": [
+    -3,
+    0,
+    0
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 180,
+   "input": "lever",
+   "offset": [
+    -1,
+    192,
+    0
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 180,
+   "input": "lever",
+   "offset": [
+    0,
+    60,
+    -1
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 180,
+   "input": "lever",
+   "offset": [
+    1,
+    120,
+    1
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 180,
+   "input": "repeater",
+   "offset": [
+    0,
+    80,
+    0
+   ],
+   "result": "pass",
+   "reload": true
+  },
+  {
+   "rotation": 180,
+   "input": "repeater",
+   "offset": [
+    -5,
+    -59,
+    -4
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 180,
+   "input": "repeater",
+   "offset": [
+    -2,
+    310,
+    2
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 180,
+   "input": "repeater",
+   "offset": [
+    6,
+    20,
+    4
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 180,
+   "input": "repeater",
+   "offset": [
+    8,
+    221,
+    -3
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 180,
+   "input": "repeater",
+   "offset": [
+    -3,
+    0,
+    0
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 180,
+   "input": "repeater",
+   "offset": [
+    -1,
+    192,
+    0
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 180,
+   "input": "repeater",
+   "offset": [
+    0,
+    60,
+    -1
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 180,
+   "input": "repeater",
+   "offset": [
+    1,
+    120,
+    1
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 270,
+   "input": "lever",
+   "offset": [
+    0,
+    80,
+    0
+   ],
+   "result": "pass",
+   "reload": true
+  },
+  {
+   "rotation": 270,
+   "input": "lever",
+   "offset": [
+    -5,
+    -59,
+    -4
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 270,
+   "input": "lever",
+   "offset": [
+    -2,
+    310,
+    2
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 270,
+   "input": "lever",
+   "offset": [
+    6,
+    20,
+    4
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 270,
+   "input": "lever",
+   "offset": [
+    8,
+    221,
+    -3
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 270,
+   "input": "lever",
+   "offset": [
+    -3,
+    0,
+    0
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 270,
+   "input": "lever",
+   "offset": [
+    -1,
+    192,
+    0
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 270,
+   "input": "lever",
+   "offset": [
+    0,
+    60,
+    -1
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 270,
+   "input": "lever",
+   "offset": [
+    1,
+    120,
+    1
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 270,
+   "input": "repeater",
+   "offset": [
+    0,
+    80,
+    0
+   ],
+   "result": "pass",
+   "reload": true
+  },
+  {
+   "rotation": 270,
+   "input": "repeater",
+   "offset": [
+    -5,
+    -59,
+    -4
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 270,
+   "input": "repeater",
+   "offset": [
+    -2,
+    310,
+    2
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 270,
+   "input": "repeater",
+   "offset": [
+    6,
+    20,
+    4
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 270,
+   "input": "repeater",
+   "offset": [
+    8,
+    221,
+    -3
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 270,
+   "input": "repeater",
+   "offset": [
+    -3,
+    0,
+    0
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 270,
+   "input": "repeater",
+   "offset": [
+    -1,
+    192,
+    0
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 270,
+   "input": "repeater",
+   "offset": [
+    0,
+    60,
+    -1
+   ],
+   "result": "pass",
+   "reload": false
+  },
+  {
+   "rotation": 270,
+   "input": "repeater",
+   "offset": [
+    1,
+    120,
+    1
+   ],
+   "result": "pass",
+   "reload": false
+  }
+ ]
+}

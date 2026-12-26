@@ -1,0 +1,1334 @@
+[
+ {
+  "name": "a3s",
+  "model": "independent inputs with external test blocks, not a one-input door",
+  "version": "26.3",
+  "origin": [
+   -1,
+   72,
+   -3
+  ],
+  "rotation": 0,
+  "volume_model": [
+   [
+    -2,
+    -1,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    7,
+    6,
+    1
+   ],
+   42
+  ],
+  "volume_without_passage": [
+   [
+    -2,
+    -1,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    7,
+    6,
+    1
+   ],
+   42
+  ],
+  "closed_quartz": 9,
+  "open_clear": true,
+  "mechanical_blocks": 26,
+  "cycles": 4,
+  "reset": true,
+  "results": [
+   {
+    "cycle": 1,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 55
+   },
+   {
+    "cycle": 1,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 2,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 2,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 3,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 3,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 4,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 4,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   }
+  ],
+  "phases": [
+   "open",
+   "close"
+  ]
+ },
+ {
+  "name": "a3s",
+  "model": "independent inputs with external test blocks, not a one-input door",
+  "version": "26.3",
+  "origin": [
+   0,
+   73,
+   -2
+  ],
+  "rotation": 90,
+  "volume_model": [
+   [
+    -2,
+    -1,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    7,
+    6,
+    1
+   ],
+   42
+  ],
+  "volume_without_passage": [
+   [
+    -2,
+    -1,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    7,
+    6,
+    1
+   ],
+   42
+  ],
+  "closed_quartz": 9,
+  "open_clear": true,
+  "mechanical_blocks": 26,
+  "cycles": 4,
+  "reset": true,
+  "results": [
+   {
+    "cycle": 1,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 55
+   },
+   {
+    "cycle": 1,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 2,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 2,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 3,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 3,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 4,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 4,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   }
+  ]
+ },
+ {
+  "name": "a3s",
+  "model": "independent inputs with external test blocks, not a one-input door",
+  "version": "26.3",
+  "origin": [
+   1,
+   74,
+   -1
+  ],
+  "rotation": 180,
+  "volume_model": [
+   [
+    -2,
+    -1,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    7,
+    6,
+    1
+   ],
+   42
+  ],
+  "volume_without_passage": [
+   [
+    -2,
+    -1,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    7,
+    6,
+    1
+   ],
+   42
+  ],
+  "closed_quartz": 9,
+  "open_clear": true,
+  "mechanical_blocks": 26,
+  "cycles": 4,
+  "reset": true,
+  "results": [
+   {
+    "cycle": 1,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 55
+   },
+   {
+    "cycle": 1,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 2,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 2,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 3,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 3,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 4,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 4,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   }
+  ]
+ },
+ {
+  "name": "a3s",
+  "model": "independent inputs with external test blocks, not a one-input door",
+  "version": "26.3",
+  "origin": [
+   2,
+   75,
+   0
+  ],
+  "rotation": 270,
+  "volume_model": [
+   [
+    -2,
+    -1,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    7,
+    6,
+    1
+   ],
+   42
+  ],
+  "volume_without_passage": [
+   [
+    -2,
+    -1,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    7,
+    6,
+    1
+   ],
+   42
+  ],
+  "closed_quartz": 9,
+  "open_clear": true,
+  "mechanical_blocks": 26,
+  "cycles": 4,
+  "reset": true,
+  "results": [
+   {
+    "cycle": 1,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 55
+   },
+   {
+    "cycle": 1,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 2,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 2,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 3,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 3,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 4,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 4,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   }
+  ]
+ },
+ {
+  "name": "q35",
+  "model": "independent inputs with external test blocks, not a one-input door",
+  "version": "26.3",
+  "origin": [
+   -1,
+   72,
+   -3
+  ],
+  "rotation": 0,
+  "volume_model": [
+   [
+    -2,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    7,
+    5,
+    1
+   ],
+   35
+  ],
+  "volume_without_passage": [
+   [
+    -2,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    7,
+    5,
+    1
+   ],
+   35
+  ],
+  "closed_quartz": 9,
+  "open_clear": true,
+  "mechanical_blocks": 22,
+  "cycles": 4,
+  "reset": true,
+  "results": [
+   {
+    "cycle": 1,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 55
+   },
+   {
+    "cycle": 1,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 2,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 2,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 3,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 3,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 4,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 4,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   }
+  ],
+  "phases": [
+   "open",
+   "close"
+  ]
+ },
+ {
+  "name": "q35",
+  "model": "independent inputs with external test blocks, not a one-input door",
+  "version": "26.3",
+  "origin": [
+   0,
+   73,
+   -2
+  ],
+  "rotation": 90,
+  "volume_model": [
+   [
+    -2,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    7,
+    5,
+    1
+   ],
+   35
+  ],
+  "volume_without_passage": [
+   [
+    -2,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    7,
+    5,
+    1
+   ],
+   35
+  ],
+  "closed_quartz": 9,
+  "open_clear": true,
+  "mechanical_blocks": 22,
+  "cycles": 4,
+  "reset": true,
+  "results": [
+   {
+    "cycle": 1,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 55
+   },
+   {
+    "cycle": 1,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 2,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 2,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 3,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 3,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 4,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 4,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   }
+  ]
+ },
+ {
+  "name": "q35",
+  "model": "independent inputs with external test blocks, not a one-input door",
+  "version": "26.3",
+  "origin": [
+   1,
+   74,
+   -1
+  ],
+  "rotation": 180,
+  "volume_model": [
+   [
+    -2,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    7,
+    5,
+    1
+   ],
+   35
+  ],
+  "volume_without_passage": [
+   [
+    -2,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    7,
+    5,
+    1
+   ],
+   35
+  ],
+  "closed_quartz": 9,
+  "open_clear": true,
+  "mechanical_blocks": 22,
+  "cycles": 4,
+  "reset": true,
+  "results": [
+   {
+    "cycle": 1,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 55
+   },
+   {
+    "cycle": 1,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 2,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 2,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 3,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 3,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 4,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 4,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   }
+  ]
+ },
+ {
+  "name": "q35",
+  "model": "independent inputs with external test blocks, not a one-input door",
+  "version": "26.3",
+  "origin": [
+   2,
+   75,
+   0
+  ],
+  "rotation": 270,
+  "volume_model": [
+   [
+    -2,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    7,
+    5,
+    1
+   ],
+   35
+  ],
+  "volume_without_passage": [
+   [
+    -2,
+    0,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    7,
+    5,
+    1
+   ],
+   35
+  ],
+  "closed_quartz": 9,
+  "open_clear": true,
+  "mechanical_blocks": 22,
+  "cycles": 4,
+  "reset": true,
+  "results": [
+   {
+    "cycle": 1,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 55
+   },
+   {
+    "cycle": 1,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 2,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 2,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 3,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 3,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   },
+   {
+    "cycle": 4,
+    "operation": "open",
+    "stable_aperture": 117,
+    "end": 125,
+    "distinct_steps": 54
+   },
+   {
+    "cycle": 4,
+    "operation": "close",
+    "stable_aperture": 115,
+    "end": 123,
+    "distinct_steps": 47
+   }
+  ]
+ },
+ {
+  "name": "n48",
+  "model": "independent inputs with external test blocks, not a one-input door",
+  "version": "26.3",
+  "origin": [
+   -1,
+   72,
+   -3
+  ],
+  "rotation": 0,
+  "volume_model": [
+   [
+    -1,
+    -3,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    6,
+    8,
+    1
+   ],
+   48
+  ],
+  "volume_without_passage": [
+   [
+    -1,
+    -3,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    6,
+    8,
+    1
+   ],
+   48
+  ],
+  "closed_quartz": 9,
+  "open_clear": true,
+  "mechanical_blocks": 20,
+  "cycles": 4,
+  "reset": true,
+  "results": [
+   {
+    "cycle": 1,
+    "operation": "close",
+    "stable_aperture": 43,
+    "end": 51,
+    "distinct_steps": 20
+   },
+   {
+    "cycle": 1,
+    "operation": "open",
+    "stable_aperture": 85,
+    "end": 93,
+    "distinct_steps": 38
+   },
+   {
+    "cycle": 2,
+    "operation": "close",
+    "stable_aperture": 43,
+    "end": 51,
+    "distinct_steps": 20
+   },
+   {
+    "cycle": 2,
+    "operation": "open",
+    "stable_aperture": 85,
+    "end": 93,
+    "distinct_steps": 38
+   },
+   {
+    "cycle": 3,
+    "operation": "close",
+    "stable_aperture": 43,
+    "end": 51,
+    "distinct_steps": 20
+   },
+   {
+    "cycle": 3,
+    "operation": "open",
+    "stable_aperture": 85,
+    "end": 93,
+    "distinct_steps": 38
+   },
+   {
+    "cycle": 4,
+    "operation": "close",
+    "stable_aperture": 43,
+    "end": 51,
+    "distinct_steps": 20
+   },
+   {
+    "cycle": 4,
+    "operation": "open",
+    "stable_aperture": 85,
+    "end": 93,
+    "distinct_steps": 38
+   }
+  ],
+  "phases": [
+   "close",
+   "open"
+  ]
+ },
+ {
+  "name": "n48",
+  "model": "independent inputs with external test blocks, not a one-input door",
+  "version": "26.3",
+  "origin": [
+   0,
+   73,
+   -2
+  ],
+  "rotation": 90,
+  "volume_model": [
+   [
+    -1,
+    -3,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    6,
+    8,
+    1
+   ],
+   48
+  ],
+  "volume_without_passage": [
+   [
+    -1,
+    -3,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    6,
+    8,
+    1
+   ],
+   48
+  ],
+  "closed_quartz": 9,
+  "open_clear": true,
+  "mechanical_blocks": 20,
+  "cycles": 4,
+  "reset": true,
+  "results": [
+   {
+    "cycle": 1,
+    "operation": "close",
+    "stable_aperture": 43,
+    "end": 51,
+    "distinct_steps": 20
+   },
+   {
+    "cycle": 1,
+    "operation": "open",
+    "stable_aperture": 85,
+    "end": 93,
+    "distinct_steps": 38
+   },
+   {
+    "cycle": 2,
+    "operation": "close",
+    "stable_aperture": 43,
+    "end": 51,
+    "distinct_steps": 20
+   },
+   {
+    "cycle": 2,
+    "operation": "open",
+    "stable_aperture": 85,
+    "end": 93,
+    "distinct_steps": 38
+   },
+   {
+    "cycle": 3,
+    "operation": "close",
+    "stable_aperture": 43,
+    "end": 51,
+    "distinct_steps": 20
+   },
+   {
+    "cycle": 3,
+    "operation": "open",
+    "stable_aperture": 85,
+    "end": 93,
+    "distinct_steps": 38
+   },
+   {
+    "cycle": 4,
+    "operation": "close",
+    "stable_aperture": 43,
+    "end": 51,
+    "distinct_steps": 20
+   },
+   {
+    "cycle": 4,
+    "operation": "open",
+    "stable_aperture": 85,
+    "end": 93,
+    "distinct_steps": 38
+   }
+  ]
+ },
+ {
+  "name": "n48",
+  "model": "independent inputs with external test blocks, not a one-input door",
+  "version": "26.3",
+  "origin": [
+   1,
+   74,
+   -1
+  ],
+  "rotation": 180,
+  "volume_model": [
+   [
+    -1,
+    -3,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    6,
+    8,
+    1
+   ],
+   48
+  ],
+  "volume_without_passage": [
+   [
+    -1,
+    -3,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    6,
+    8,
+    1
+   ],
+   48
+  ],
+  "closed_quartz": 9,
+  "open_clear": true,
+  "mechanical_blocks": 20,
+  "cycles": 4,
+  "reset": true,
+  "results": [
+   {
+    "cycle": 1,
+    "operation": "close",
+    "stable_aperture": 43,
+    "end": 51,
+    "distinct_steps": 20
+   },
+   {
+    "cycle": 1,
+    "operation": "open",
+    "stable_aperture": 85,
+    "end": 93,
+    "distinct_steps": 38
+   },
+   {
+    "cycle": 2,
+    "operation": "close",
+    "stable_aperture": 43,
+    "end": 51,
+    "distinct_steps": 20
+   },
+   {
+    "cycle": 2,
+    "operation": "open",
+    "stable_aperture": 85,
+    "end": 93,
+    "distinct_steps": 38
+   },
+   {
+    "cycle": 3,
+    "operation": "close",
+    "stable_aperture": 43,
+    "end": 51,
+    "distinct_steps": 20
+   },
+   {
+    "cycle": 3,
+    "operation": "open",
+    "stable_aperture": 85,
+    "end": 93,
+    "distinct_steps": 38
+   },
+   {
+    "cycle": 4,
+    "operation": "close",
+    "stable_aperture": 43,
+    "end": 51,
+    "distinct_steps": 20
+   },
+   {
+    "cycle": 4,
+    "operation": "open",
+    "stable_aperture": 85,
+    "end": 93,
+    "distinct_steps": 38
+   }
+  ]
+ },
+ {
+  "name": "n48",
+  "model": "independent inputs with external test blocks, not a one-input door",
+  "version": "26.3",
+  "origin": [
+   2,
+   75,
+   0
+  ],
+  "rotation": 270,
+  "volume_model": [
+   [
+    -1,
+    -3,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    6,
+    8,
+    1
+   ],
+   48
+  ],
+  "volume_without_passage": [
+   [
+    -1,
+    -3,
+    0
+   ],
+   [
+    4,
+    4,
+    0
+   ],
+   [
+    6,
+    8,
+    1
+   ],
+   48
+  ],
+  "closed_quartz": 9,
+  "open_clear": true,
+  "mechanical_blocks": 20,
+  "cycles": 4,
+  "reset": true,
+  "results": [
+   {
+    "cycle": 1,
+    "operation": "close",
+    "stable_aperture": 43,
+    "end": 51,
+    "distinct_steps": 20
+   },
+   {
+    "cycle": 1,
+    "operation": "open",
+    "stable_aperture": 85,
+    "end": 93,
+    "distinct_steps": 38
+   },
+   {
+    "cycle": 2,
+    "operation": "close",
+    "stable_aperture": 43,
+    "end": 51,
+    "distinct_steps": 20
+   },
+   {
+    "cycle": 2,
+    "operation": "open",
+    "stable_aperture": 85,
+    "end": 93,
+    "distinct_steps": 38
+   },
+   {
+    "cycle": 3,
+    "operation": "close",
+    "stable_aperture": 43,
+    "end": 51,
+    "distinct_steps": 20
+   },
+   {
+    "cycle": 3,
+    "operation": "open",
+    "stable_aperture": 85,
+    "end": 93,
+    "distinct_steps": 38
+   },
+   {
+    "cycle": 4,
+    "operation": "close",
+    "stable_aperture": 43,
+    "end": 51,
+    "distinct_steps": 20
+   },
+   {
+    "cycle": 4,
+    "operation": "open",
+    "stable_aperture": 85,
+    "end": 93,
+    "distinct_steps": 38
+   }
+  ]
+ }
+]

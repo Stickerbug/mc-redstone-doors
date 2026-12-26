@@ -1,0 +1,139 @@
+{
+ "version": "26.3",
+ "design": "n42.json",
+ "sha256": "9f05f1047319b07ddfe9ad91150caca8b4c1eb0dc68a2739da41a3f2509cd4c9",
+ "placement": "offset into chunk x,z. origin from -8 to 7 inclusive. Rotation & mirror applied first",
+ "heights": [
+  -57,
+  -35,
+  -1,
+  0,
+  1,
+  16,
+  71,
+  80,
+  143,
+  201,
+  255,
+  301,
+  309
+ ],
+ "cycles_each": 1,
+ "tests": 4096,
+ "passed": 4096,
+ "failures": [],
+ "rows": [
+  {
+   "rotation": 0,
+   "reflected": false,
+   "input": "lever",
+   "passed": 256,
+   "total": 256
+  },
+  {
+   "rotation": 0,
+   "reflected": false,
+   "input": "repeater",
+   "passed": 256,
+   "total": 256
+  },
+  {
+   "rotation": 90,
+   "reflected": false,
+   "input": "lever",
+   "passed": 256,
+   "total": 256
+  },
+  {
+   "rotation": 90,
+   "reflected": false,
+   "input": "repeater",
+   "passed": 256,
+   "total": 256
+  },
+  {
+   "rotation": 180,
+   "reflected": false,
+   "input": "lever",
+   "passed": 256,
+   "total": 256
+  },
+  {
+   "rotation": 180,
+   "reflected": false,
+   "input": "repeater",
+   "passed": 256,
+   "total": 256
+  },
+  {
+   "rotation": 270,
+   "reflected": false,
+   "input": "lever",
+   "passed": 256,
+   "total": 256
+  },
+  {
+   "rotation": 270,
+   "reflected": false,
+   "input": "repeater",
+   "passed": 256,
+   "total": 256
+  },
+  {
+   "rotation": 0,
+   "reflected": true,
+   "input": "lever",
+   "passed": 256,
+   "total": 256
+  },
+  {
+   "rotation": 0,
+   "reflected": true,
+   "input": "repeater",
+   "passed": 256,
+   "total": 256
+  },
+  {
+   "rotation": 90,
+   "reflected": true,
+   "input": "lever",
+   "passed": 256,
+   "total": 256
+  },
+  {
+   "rotation": 90,
+   "reflected": true,
+   "input": "repeater",
+   "passed": 256,
+   "total": 256
+  },
+  {
+   "rotation": 180,
+   "reflected": true,
+   "input": "lever",
+   "passed": 256,
+   "total": 256
+  },
+  {
+   "rotation": 180,
+   "reflected": true,
+   "input": "repeater",
+   "passed": 256,
+   "total": 256
+  },
+  {
+   "rotation": 270,
+   "reflected": true,
+   "input": "lever",
+   "passed": 256,
+   "total": 256
+  },
+  {
+   "rotation": 270,
+   "reflected": true,
+   "input": "repeater",
+   "passed": 256,
+   "total": 256
+  }
+ ]
+}

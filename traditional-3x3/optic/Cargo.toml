@@ -1,0 +1,9 @@
+[package]
+name="optic"
+version="0.1.0"
+edition="2024"
+
+[dependencies]
+redsim = { path="../ref/rs/crates/redsim" }
+[profile.release]
+codegen-units=12
