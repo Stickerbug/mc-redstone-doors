@@ -1,0 +1,177 @@
+{
+ "credit": "Jeffrey Zhu, https://abfielder.com/schematicdetail/jeffrey-zhu/3x3-piston-door/42. See CLASSICS.zh.md. Iron to quartz, yellow wool to stone, one direct wall lever. Door mechanism previously used for other diagnostics. This particular layout not used to choose the ranking weights.",
+ "code": {
+  "review/routing.py": "973463090d988bc7703d5b83dba713772942a674addb20c1df2536da7becbdd4",
+  "review/repair_bench.py": "2074f924126209293ef8115a6654d6ce3f1e13c4e6f8a4f0162c8f6e6d977bef"
+ },
+ "budget": 96,
+ "baseline": {
+  "counts": {
+   "all_two_faults": 405,
+   "needs_two": 372,
+   "neither_reversal_strictly_improves": 63,
+   "no_shortest_path_improves": 63,
+   "screen_invalid": 33,
+   "local_minimum_or_tie": 53,
+   "both_reversals_worse_or_invalid": 1,
+   "both_reversals_scored_worse": 1,
+   "all_shortest_paths_worsen_or_break": 1
+  },
+  "rank_hist": {
+   "32": 20,
+   "44": 12,
+   "56": 3,
+   "72": 9,
+   "42": 21,
+   "52": 12,
+   "54": 4,
+   "62": 9,
+   "12": 21,
+   "36": 2,
+   "40": 73,
+   "60": 3,
+   "22": 25,
+   "20": 59,
+   "34": 9,
+   "10": 18,
+   "30": 66,
+   "50": 3,
+   "24": 3
+  },
+  "cases_sha": "5b0b4cb35486d9e813bf0250337a8c502a2a48f24c4a8b112e3f722ada29cf76",
+  "hits": {
+   "strict": [
+    295,
+    290,
+    289,
+    290
+   ],
+   "neutral": [
+    310,
+    307,
+    304,
+    307
+   ],
+   "best": [
+    310,
+    307,
+    304,
+    307
+   ],
+   "both": [
+    341,
+    341,
+    340,
+    341
+   ],
+   "cover": [
+    206,
+    204,
+    210,
+    209
+   ],
+   "random": [
+    63,
+    56,
+    57,
+    58
+   ]
+  }
+ },
+ "ranked": {
+  "n": 372,
+  "barriers": 63,
+  "hits": {
+   "geometry": [
+    [
+     363,
+     58
+    ],
+    [
+     363,
+     58
+    ],
+    [
+     363,
+     58
+    ],
+    [
+     362,
+     57
+    ]
+   ],
+   "geometry_and_rarity": [
+    [
+     367,
+     61
+    ],
+    [
+     367,
+     61
+    ],
+    [
+     367,
+     61
+    ],
+    [
+     367,
+     61
+    ]
+   ],
+   "add_single_gain": [
+    [
+     370,
+     61
+    ],
+    [
+     370,
+     61
+    ],
+    [
+     370,
+     61
+    ],
+    [
+     370,
+     61
+    ]
+   ],
+   "response_only": [
+    [
+     349,
+     41
+    ],
+    [
+     350,
+     42
+    ],
+    [
+     350,
+     41
+    ],
+    [
+     351,
+     43
+    ]
+   ],
+   "combined": [
+    [
+     370,
+     61
+    ],
+    [
+     370,
+     61
+    ],
+    [
+     370,
+     61
+    ],
+    [
+     370,
+     61
+    ]
+   ]
+  }
+ }
+}

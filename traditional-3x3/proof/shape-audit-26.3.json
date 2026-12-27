@@ -1,0 +1,266 @@
+{
+ "version": {
+  "event": "ready",
+  "version": "26.3"
+ },
+ "static": {
+  "samples": 892,
+  "states": 70,
+  "mismatches": 0,
+  "first": []
+ },
+ "cases": [
+  {
+   "input": "-2 4 1 0 1 5 0 0 1 sQeee<L/Fdxxx7s/N>###^Q/r.###.l/r.###.l/^!u..l^/L<Qu.vl",
+   "rotation": 0,
+   "start": "oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "evolution": [
+    "oak_leaves[distance=7,persistent=true,waterlogged=false]"
+   ],
+   "diff": {
+    "frames": 87,
+    "bad_frames": 0,
+    "diffs": 0,
+    "first": [],
+    "ticks": [
+     [
+      1,
+      22,
+      21,
+      22,
+      21
+     ],
+     [
+      1,
+      22,
+      21,
+      22,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "input": "-2 4 1 0 1 5 0 0 1 sQeee<L/Fdxxx7s/N>###^Q/r.###.l/r.###.l/^!u..l^/L<Qu.vl",
+   "rotation": 90,
+   "start": "oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "evolution": [
+    "oak_leaves[distance=7,persistent=true,waterlogged=false]"
+   ],
+   "diff": {
+    "frames": 87,
+    "bad_frames": 0,
+    "diffs": 0,
+    "first": [],
+    "ticks": [
+     [
+      1,
+      22,
+      21,
+      22,
+      21
+     ],
+     [
+      1,
+      22,
+      21,
+      22,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "input": "-2 4 1 0 1 5 0 0 1 sQeee<L/Fdxxx7s/N>###^Q/r.###.l/r.###.l/^!u..l^/L<Qu.vl",
+   "rotation": 180,
+   "start": "oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "evolution": [
+    "oak_leaves[distance=7,persistent=true,waterlogged=false]"
+   ],
+   "diff": {
+    "frames": 87,
+    "bad_frames": 0,
+    "diffs": 0,
+    "first": [],
+    "ticks": [
+     [
+      1,
+      22,
+      21,
+      22,
+      21
+     ],
+     [
+      1,
+      22,
+      21,
+      22,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "input": "-2 4 1 0 1 5 0 0 1 sQeee<L/Fdxxx7s/N>###^Q/r.###.l/r.###.l/^!u..l^/L<Qu.vl",
+   "rotation": 270,
+   "start": "oak_leaves[distance=7,persistent=true,waterlogged=false]",
+   "evolution": [
+    "oak_leaves[distance=7,persistent=true,waterlogged=false]"
+   ],
+   "diff": {
+    "frames": 87,
+    "bad_frames": 0,
+    "diffs": 0,
+    "first": [],
+    "ticks": [
+     [
+      1,
+      22,
+      21,
+      22,
+      21
+     ],
+     [
+      1,
+      22,
+      21,
+      22,
+      21
+     ]
+    ]
+   }
+  },
+  {
+   "input": "-2 4 1 0 1 5 0 0 1 7>eee<L/^Lxxxr./F>###%^/r.###.l/r.###.l/^ru..W^/L<Qu.Bl",
+   "rotation": 0,
+   "start": "cobblestone_wall[east=tall,north=none,south=none,up=false,waterlogged=false,west=tall]",
+   "evolution": [
+    "cobblestone_wall[east=low,north=none,south=none,up=true,waterlogged=false,west=none]",
+    "cobblestone_wall[east=low,north=none,south=none,up=true,waterlogged=false,west=tall]",
+    "cobblestone_wall[east=tall,north=none,south=none,up=false,waterlogged=false,west=tall]",
+    "cobblestone_wall[east=tall,north=none,south=none,up=true,waterlogged=false,west=none]"
+   ],
+   "diff": {
+    "frames": 133,
+    "bad_frames": 0,
+    "diffs": 0,
+    "first": [],
+    "ticks": [
+     [
+      1,
+      33,
+      33,
+      33,
+      33
+     ],
+     [
+      1,
+      33,
+      33,
+      33,
+      33
+     ]
+    ]
+   }
+  },
+  {
+   "input": "-2 4 1 0 1 5 0 0 1 7>eee<L/^Lxxxr./F>###%^/r.###.l/r.###.l/^ru..W^/L<Qu.Bl",
+   "rotation": 90,
+   "start": "cobblestone_wall[east=none,north=tall,south=tall,up=false,waterlogged=false,west=none]",
+   "evolution": [
+    "cobblestone_wall[east=none,north=none,south=low,up=true,waterlogged=false,west=none]",
+    "cobblestone_wall[east=none,north=none,south=tall,up=true,waterlogged=false,west=none]",
+    "cobblestone_wall[east=none,north=tall,south=low,up=true,waterlogged=false,west=none]",
+    "cobblestone_wall[east=none,north=tall,south=tall,up=false,waterlogged=false,west=none]"
+   ],
+   "diff": {
+    "frames": 133,
+    "bad_frames": 0,
+    "diffs": 0,
+    "first": [],
+    "ticks": [
+     [
+      1,
+      33,
+      33,
+      33,
+      33
+     ],
+     [
+      1,
+      33,
+      33,
+      33,
+      33
+     ]
+    ]
+   }
+  },
+  {
+   "input": "-2 4 1 0 1 5 0 0 1 7>eee<L/^Lxxxr./F>###%^/r.###.l/r.###.l/^ru..W^/L<Qu.Bl",
+   "rotation": 180,
+   "start": "cobblestone_wall[east=tall,north=none,south=none,up=false,waterlogged=false,west=tall]",
+   "evolution": [
+    "cobblestone_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=low]",
+    "cobblestone_wall[east=none,north=none,south=none,up=true,waterlogged=false,west=tall]",
+    "cobblestone_wall[east=tall,north=none,south=none,up=false,waterlogged=false,west=tall]",
+    "cobblestone_wall[east=tall,north=none,south=none,up=true,waterlogged=false,west=low]"
+   ],
+   "diff": {
+    "frames": 133,
+    "bad_frames": 0,
+    "diffs": 0,
+    "first": [],
+    "ticks": [
+     [
+      1,
+      33,
+      33,
+      33,
+      33
+     ],
+     [
+      1,
+      33,
+      33,
+      33,
+      33
+     ]
+    ]
+   }
+  },
+  {
+   "input": "-2 4 1 0 1 5 0 0 1 7>eee<L/^Lxxxr./F>###%^/r.###.l/r.###.l/^ru..W^/L<Qu.Bl",
+   "rotation": 270,
+   "start": "cobblestone_wall[east=none,north=tall,south=tall,up=false,waterlogged=false,west=none]",
+   "evolution": [
+    "cobblestone_wall[east=none,north=low,south=none,up=true,waterlogged=false,west=none]",
+    "cobblestone_wall[east=none,north=low,south=tall,up=true,waterlogged=false,west=none]",
+    "cobblestone_wall[east=none,north=tall,south=none,up=true,waterlogged=false,west=none]",
+    "cobblestone_wall[east=none,north=tall,south=tall,up=false,waterlogged=false,west=none]"
+   ],
+   "diff": {
+    "frames": 133,
+    "bad_frames": 0,
+    "diffs": 0,
+    "first": [],
+    "ticks": [
+     [
+      1,
+      33,
+      33,
+      33,
+      33
+     ],
+     [
+      1,
+      33,
+      33,
+      33,
+      33
+     ]
+    ]
+   }
+  }
+ ]
+}

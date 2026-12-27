@@ -1,0 +1,43 @@
+{
+ "cases": 16189,
+ "sha256": "81a1fed076b44ba35689bae979bb7450e3ba3d2f67cba859f642bce0850b112e",
+ "meaning": "Four bits from permissive to tighter. 1 is not ruled out. Models 0..2 must equal packing.py. Fourth also requires a possible body in each push-chain cell, including a movable rail as optional. The first visible endpoint is from an independent Rust replay and evaluated only in this direction.",
+ "groups": {
+  "26.3 7x7 closed": {
+   "all": 3571,
+   "1111": 2147,
+   "1100": 1423,
+   "blocked": 1424,
+   "failed_mask_128": 1124,
+   "failed_mask_16": 300,
+   "1110": 1
+  },
+  "26.3 7x7 open": {
+   "all": 3541,
+   "1111": 3372,
+   "first_half_pass": 2689,
+   "1100": 110,
+   "blocked": 169,
+   "failed_mask_16": 169,
+   "0000": 56,
+   "1000": 3
+  },
+  "1.21.1 7x7 closed": {
+   "all": 1003,
+   "1111": 1003,
+   "first_half_pass": 118
+  },
+  "26.3 6x9 closed": {
+   "all": 2315,
+   "1111": 2312,
+   "1100": 3,
+   "blocked": 3,
+   "failed_mask_128": 3
+  },
+  "26.3 6x9 open": {
+   "all": 5759,
+   "1111": 5759,
+   "first_half_pass": 5759
+  }
+ }
+}

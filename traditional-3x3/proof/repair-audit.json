@@ -1,0 +1,303 @@
+{
+ "task": "Turn exactly two different original observers to any of the three other in-plane directions. Keep only scored failures that have no one-step exact repair. Break ties randomly using a per-trial hash of the damaged layout, plus seed. Distinct direct orientations. Reference is hidden during ranking. Rust model. A solution needs both exact aperture endpoints, zero block-state reset distance and a repeated cycle. The statistic is conditional on this benchmark, not a new door.",
+ "budget": 96,
+ "seeds": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "controls": {
+  "n39": {
+   "healthy": "-2 4 0 0 1 5 0 0 0 ..ddd../..###../Q>...<Q/r#...#l/r#...#l/<^###l^/.L<uvv^/u>Fu>>N",
+   "counts": {
+    "all_two_faults": 594,
+    "needs_two": 464,
+    "screen_invalid": 130,
+    "neither_reversal_strictly_improves": 195,
+    "local_minimum_or_tie": 180,
+    "no_shortest_path_improves": 195,
+    "both_reversals_worse_or_invalid": 19,
+    "both_reversals_scored_worse": 16,
+    "all_shortest_paths_worsen_or_break": 19
+   },
+   "example": {
+    "trap": {
+     "broken": "-2 4 0 0 1 5 0 0 0 ..ddd../..###../Q>...<Q/r#...#l/r#...#l/<^###l^/.L<uv>^/u^Fu>>N",
+     "correct_first": "-2 4 0 0 1 5 0 0 0 ..ddd../..###../Q>...<Q/r#...#l/r#...#l/<^###l^/.L<uvv^/u^Fu>>N",
+     "correct_second": "-2 4 0 0 1 5 0 0 0 ..ddd../..###../Q>...<Q/r#...#l/r#...#l/<^###l^/.L<uv>^/u>Fu>>N",
+     "intact": "-2 4 0 0 1 5 0 0 0 ..ddd../..###../Q>...<Q/r#...#l/r#...#l/<^###l^/.L<uvv^/u>Fu>>N",
+     "grades": [
+      {
+       "status": "scored",
+       "rank": 10,
+       "op": 0,
+       "cl": 16,
+       "reset": 0,
+       "gt_open": 23,
+       "gt_close": 19,
+       "n": 2,
+       "win": 0,
+       "repeat": 1,
+       "old_timing": 12,
+       "setup": 0,
+       "pending": 0
+      },
+      {
+       "status": "scored",
+       "rank": 13,
+       "op": 2,
+       "cl": 0,
+       "reset": 3,
+       "gt_open": 21,
+       "gt_close": 19,
+       "n": 2,
+       "win": 0,
+       "repeat": 0,
+       "old_timing": 4,
+       "setup": 0,
+       "pending": 0
+      },
+      {
+       "status": "scored",
+       "rank": 24,
+       "op": 2,
+       "cl": 16,
+       "reset": 4,
+       "gt_open": 31,
+       "gt_close": 19,
+       "n": 2,
+       "win": 0,
+       "repeat": 0,
+       "old_timing": 12,
+       "setup": 0,
+       "pending": 0
+      },
+      {
+       "status": "scored",
+       "rank": 0,
+       "op": 0,
+       "cl": 0,
+       "reset": 0,
+       "gt_open": 31,
+       "gt_close": 19,
+       "n": 4,
+       "win": 2,
+       "repeat": 1,
+       "old_timing": 12,
+       "setup": 0,
+       "pending": 0
+      }
+     ],
+     "repairs_at_two": 1
+    }
+   },
+   "rank_hist": {
+    "60": 9,
+    "40": 114,
+    "43": 9,
+    "42": 3,
+    "28": 4,
+    "27": 1,
+    "22": 18,
+    "20": 215,
+    "14": 6,
+    "37": 3,
+    "25": 12,
+    "12": 9,
+    "15": 3,
+    "13": 6,
+    "26": 3,
+    "24": 24,
+    "23": 15,
+    "35": 3,
+    "34": 3,
+    "10": 3,
+    "33": 1
+   },
+   "cases_sha": "541e30ef7ad7e21f63407cec6a6bb932a3e802c8a80a1dbde496a3f058d9fa09",
+   "hits": {
+    "strict": [
+     239,
+     239,
+     240,
+     240
+    ],
+    "neutral": [
+     259,
+     265,
+     258,
+     269
+    ],
+    "best": [
+     259,
+     265,
+     258,
+     269
+    ],
+    "both": [
+     213,
+     212,
+     215,
+     217
+    ],
+    "cover": [
+     59,
+     59,
+     58,
+     59
+    ],
+    "random": [
+     50,
+     52,
+     45,
+     54
+    ]
+   }
+  },
+  "fourdelay": {
+   "healthy": "-2 5 0 4 1 6 0 5 1 .^ld<Qd/F<dd>F./s4###v^/QQ...#l/r#...#l/r#...#l/^I###lv/QL<u<QL",
+   "counts": {
+    "all_two_faults": 405,
+    "needs_two": 403,
+    "screen_invalid": 2,
+    "neither_reversal_strictly_improves": 46,
+    "local_minimum_or_tie": 46,
+    "no_shortest_path_improves": 46
+   },
+   "example": {},
+   "rank_hist": {
+    "82": 6,
+    "92": 3,
+    "60": 30,
+    "50": 48,
+    "42": 37,
+    "62": 33,
+    "72": 12,
+    "70": 5,
+    "80": 4,
+    "90": 1,
+    "74": 9,
+    "32": 39,
+    "54": 11,
+    "52": 9,
+    "40": 45,
+    "30": 87,
+    "34": 3,
+    "36": 3,
+    "12": 3,
+    "22": 9,
+    "20": 6
+   },
+   "cases_sha": "2bc8f11bc108f9dc741262dbddae2174f9a91379332c32e52b13a8fa30ed0b52",
+   "hits": {
+    "strict": [
+     355,
+     356,
+     354,
+     355
+    ],
+    "neutral": [
+     365,
+     365,
+     367,
+     361
+    ],
+    "best": [
+     365,
+     365,
+     367,
+     361
+    ],
+    "both": [
+     389,
+     390,
+     388,
+     385
+    ],
+    "cover": [
+     256,
+     249,
+     257,
+     255
+    ],
+    "random": [
+     67,
+     70,
+     64,
+     66
+    ]
+   }
+  },
+  "onebutton": {
+   "healthy": "-2 5 0 4 1 6 0 5 1 dQ>dr^./.sQdd>F/^v###8s/r#...QQ/r#...#l/r#...#l/vr###I^/LQ>uQ>L",
+   "counts": {
+    "all_two_faults": 324,
+    "needs_two": 322,
+    "neither_reversal_strictly_improves": 37,
+    "local_minimum_or_tie": 37,
+    "no_shortest_path_improves": 37,
+    "screen_invalid": 2
+   },
+   "example": {},
+   "rank_hist": {
+    "82": 6,
+    "92": 3,
+    "74": 9,
+    "32": 21,
+    "42": 10,
+    "62": 27,
+    "50": 26,
+    "60": 50,
+    "80": 6,
+    "90": 3,
+    "70": 3,
+    "72": 9,
+    "52": 9,
+    "30": 69,
+    "40": 63,
+    "54": 2,
+    "20": 6
+   },
+   "cases_sha": "8031913b14ada222312e6b54af4fc177f6d22cb873a789b39916db7e49aa7c90",
+   "hits": {
+    "strict": [
+     285,
+     285,
+     284,
+     285
+    ],
+    "neutral": [
+     300,
+     299,
+     297,
+     303
+    ],
+    "best": [
+     300,
+     299,
+     297,
+     303
+    ],
+    "both": [
+     322,
+     322,
+     322,
+     322
+    ],
+    "cover": [
+     224,
+     211,
+     219,
+     223
+    ],
+    "random": [
+     73,
+     67,
+     71,
+     77
+    ]
+   }
+  }
+ }
+}

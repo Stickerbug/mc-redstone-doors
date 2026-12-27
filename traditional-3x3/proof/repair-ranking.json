@@ -1,0 +1,300 @@
+{
+ "limits": "The same failures as repair-audit.json. Every strategy pays for all single rotations. A success is the first complete solution in the remaining ranked pairs. Each [total,subset] reports total successes and those without an improving first step among any exact two-turn restorations. Heuristics designed after looking at earlier aggregate results on this benchmark. Descriptive in-sample diagnostics only.",
+ "budget": 96,
+ "seeds": [
+  0,
+  1,
+  2,
+  3
+ ],
+ "controls": {
+  "n39": {
+   "n": 464,
+   "barriers": 195,
+   "hits": {
+    "geometry": [
+     [
+      359,
+      166
+     ],
+     [
+      359,
+      164
+     ],
+     [
+      363,
+      167
+     ],
+     [
+      360,
+      167
+     ]
+    ],
+    "geometry_and_rarity": [
+     [
+      421,
+      185
+     ],
+     [
+      421,
+      185
+     ],
+     [
+      422,
+      185
+     ],
+     [
+      421,
+      185
+     ]
+    ],
+    "add_single_gain": [
+     [
+      447,
+      185
+     ],
+     [
+      447,
+      185
+     ],
+     [
+      447,
+      185
+     ],
+     [
+      447,
+      185
+     ]
+    ],
+    "response_only": [
+     [
+      419,
+      157
+     ],
+     [
+      417,
+      155
+     ],
+     [
+      419,
+      157
+     ],
+     [
+      419,
+      157
+     ]
+    ],
+    "combined": [
+     [
+      453,
+      190
+     ],
+     [
+      454,
+      190
+     ],
+     [
+      454,
+      190
+     ],
+     [
+      453,
+      190
+     ]
+    ]
+   }
+  },
+  "fourdelay": {
+   "n": 403,
+   "barriers": 46,
+   "hits": {
+    "geometry": [
+     [
+      372,
+      45
+     ],
+     [
+      371,
+      44
+     ],
+     [
+      373,
+      45
+     ],
+     [
+      373,
+      45
+     ]
+    ],
+    "geometry_and_rarity": [
+     [
+      395,
+      45
+     ],
+     [
+      397,
+      45
+     ],
+     [
+      395,
+      45
+     ],
+     [
+      397,
+      45
+     ]
+    ],
+    "add_single_gain": [
+     [
+      403,
+      46
+     ],
+     [
+      403,
+      46
+     ],
+     [
+      403,
+      46
+     ],
+     [
+      403,
+      46
+     ]
+    ],
+    "response_only": [
+     [
+      403,
+      46
+     ],
+     [
+      403,
+      46
+     ],
+     [
+      403,
+      46
+     ],
+     [
+      403,
+      46
+     ]
+    ],
+    "combined": [
+     [
+      403,
+      46
+     ],
+     [
+      403,
+      46
+     ],
+     [
+      403,
+      46
+     ],
+     [
+      403,
+      46
+     ]
+    ]
+   }
+  },
+  "onebutton": {
+   "n": 322,
+   "barriers": 37,
+   "hits": {
+    "geometry": [
+     [
+      314,
+      36
+     ],
+     [
+      312,
+      36
+     ],
+     [
+      315,
+      37
+     ],
+     [
+      311,
+      37
+     ]
+    ],
+    "geometry_and_rarity": [
+     [
+      322,
+      37
+     ],
+     [
+      322,
+      37
+     ],
+     [
+      322,
+      37
+     ],
+     [
+      322,
+      37
+     ]
+    ],
+    "add_single_gain": [
+     [
+      322,
+      37
+     ],
+     [
+      322,
+      37
+     ],
+     [
+      322,
+      37
+     ],
+     [
+      322,
+      37
+     ]
+    ],
+    "response_only": [
+     [
+      322,
+      37
+     ],
+     [
+      322,
+      37
+     ],
+     [
+      322,
+      37
+     ],
+     [
+      322,
+      37
+     ]
+    ],
+    "combined": [
+     [
+      322,
+      37
+     ],
+     [
+      322,
+      37
+     ],
+     [
+      322,
+      37
+     ],
+     [
+      322,
+      37
+     ]
+    ]
+   }
+  }
+ }
+}

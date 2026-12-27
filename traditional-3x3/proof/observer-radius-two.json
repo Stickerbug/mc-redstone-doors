@@ -1,0 +1,85 @@
+{
+ "task": "Union of zero, one and two in-plane observer rotations around every retained rank<20 encoding, fixed rest of grid and installed control. No score filter for intermediate variants. Raw copies include encoding repeats. Exact dedup within a given version, body and observer positions, normalizing #/Q for quartz, historical comma as air and ignoring style. Each switch used once per transition. 144 gt cap, must be idle. First erroneous stable face terminates a test. Model only, not a general impossibility or vanilla certification.",
+ "groups": {
+  "0": {
+   "version": "26.3",
+   "starts": 5062,
+   "groups": 4917,
+   "sha256": "535f2ecf2539ba2f46cb81e9a448021d6d7c01f36ea7208bbdab95dec5fba39f",
+   "raw": 3020797,
+   "unique": 2999044,
+   "results": {
+    "start": 546,
+    "first_invalid": 389543,
+    "first_timeout": 23696,
+    "first_incomplete": 2521485,
+    "second_invalid": 111,
+    "second_timeout": 1641,
+    "second_incomplete": 62022,
+    "both_complete": 0,
+    "model_cycles": 0
+   },
+   "witnesses": []
+  },
+  "1": {
+   "version": "26.3",
+   "starts": 5065,
+   "groups": 4917,
+   "sha256": "fba5df47b454e2423c87dd39e85cc31723aa2d89156f338bcee3509d1b9240c3",
+   "raw": 3020788,
+   "unique": 2999491,
+   "results": {
+    "start": 436,
+    "first_invalid": 384649,
+    "first_timeout": 22846,
+    "first_incomplete": 2528230,
+    "second_invalid": 142,
+    "second_timeout": 1603,
+    "second_incomplete": 61585,
+    "both_complete": 0,
+    "model_cycles": 0
+   },
+   "witnesses": []
+  },
+  "2": {
+   "version": "26.3",
+   "starts": 5059,
+   "groups": 4917,
+   "sha256": "ecdbb261a108eac1ef6d9316b38c54ac45abe68003e61b827c718cbb764bad2e",
+   "raw": 3020818,
+   "unique": 2999399,
+   "results": {
+    "start": 564,
+    "first_invalid": 386338,
+    "first_timeout": 23158,
+    "first_incomplete": 2527312,
+    "second_invalid": 113,
+    "second_timeout": 1453,
+    "second_incomplete": 60461,
+    "both_complete": 0,
+    "model_cycles": 0
+   },
+   "witnesses": []
+  },
+  "3": {
+   "version": "1.21.1",
+   "starts": 1003,
+   "groups": 979,
+   "sha256": "8a239ee3254e8b88fbb5d8bc4933fb704909320981e580ee60caf94387ce7eed",
+   "raw": 320752,
+   "unique": 318374,
+   "results": {
+    "start": 0,
+    "first_invalid": 4435,
+    "first_timeout": 4247,
+    "first_incomplete": 309376,
+    "second_invalid": 0,
+    "second_timeout": 0,
+    "second_incomplete": 316,
+    "both_complete": 0,
+    "model_cycles": 0
+   },
+   "witnesses": []
+  }
+ }
+}

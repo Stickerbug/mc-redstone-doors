@@ -1,0 +1,174 @@
+{
+ "engine": {
+  "event": "ready",
+  "version": "26.3"
+ },
+ "input": "lever",
+ "reload": true,
+ "cycles": 8,
+ "timeline": [
+  {
+   "action": "close",
+   "idle_gt": 19
+  },
+  {
+   "action": "open",
+   "idle_gt": 31
+  },
+  {
+   "action": "close",
+   "idle_gt": 19
+  },
+  {
+   "action": "open",
+   "idle_gt": 31
+  },
+  {
+   "action": "close",
+   "idle_gt": 19
+  },
+  {
+   "action": "open",
+   "idle_gt": 31
+  },
+  {
+   "action": "close",
+   "idle_gt": 19
+  },
+  {
+   "action": "open",
+   "idle_gt": 31
+  },
+  {
+   "action": "close",
+   "idle_gt": 19
+  },
+  {
+   "action": "open",
+   "idle_gt": 31
+  },
+  {
+   "action": "close",
+   "idle_gt": 19
+  },
+  {
+   "action": "open",
+   "idle_gt": 31
+  },
+  {
+   "action": "close",
+   "idle_gt": 19
+  },
+  {
+   "action": "open",
+   "idle_gt": 31
+  },
+  {
+   "action": "close",
+   "idle_gt": 19
+  },
+  {
+   "action": "open",
+   "idle_gt": 31
+  }
+ ],
+ "dimensions": [
+  7,
+  8,
+  1
+ ],
+ "volume": 56,
+ "extrema_point_action_tick_state": {
+  "x-": [
+   [
+    -2,
+    -3,
+    0
+   ],
+   0,
+   0,
+   "sticky_piston[extended=false,facing=up]"
+  ],
+  "x+": [
+   [
+    4,
+    -3,
+    0
+   ],
+   0,
+   0,
+   "note_block[instrument=harp,note=0,powered=false]"
+  ],
+  "y-": [
+   [
+    -2,
+    -3,
+    0
+   ],
+   0,
+   0,
+   "sticky_piston[extended=false,facing=up]"
+  ],
+  "y+": [
+   [
+    0,
+    4,
+    0
+   ],
+   0,
+   0,
+   "sticky_piston[extended=false,facing=down]"
+  ],
+  "z-": [
+   [
+    -2,
+    -3,
+    0
+   ],
+   0,
+   0,
+   "sticky_piston[extended=false,facing=up]"
+  ],
+  "z+": [
+   [
+    -2,
+    -3,
+    0
+   ],
+   0,
+   0,
+   "sticky_piston[extended=false,facing=up]"
+  ]
+ },
+ "tracked_all_ticks": true,
+ "full_envelope": [
+  [
+   -2,
+   -3,
+   0
+  ],
+  [
+   4,
+   4,
+   0
+  ],
+  [
+   7,
+   8,
+   1
+  ],
+  56
+ ],
+ "hallway_exclusion": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   2,
+   2,
+   1
+  ]
+ ]
+}

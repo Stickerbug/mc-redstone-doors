@@ -1,0 +1,198 @@
+{
+ "rows": 1405752,
+ "unlisted": {
+  ",": 1402
+ },
+ "where": {
+  "arc-contact-creek-151": 280,
+  "arc-contact-hill-304": 58,
+  "arc-contact-pool-417": 239,
+  "arc-contact-river-53": 229,
+  "arc-shuttle-jetty-134": 28,
+  "arc-shuttle-jetty-594": 5,
+  "arc-twigs-creek-150": 100,
+  "arc-twigs-hill-913": 342,
+  "arc-twigs-pool-146": 48,
+  "arc-twigs-river-646": 73
+ },
+ "intervention": "Remove literal comma from operator alphabets, preserve old meaning as empty cell on reading old tags, assert on unrecognized glyphs during simulation.",
+ "tests": [
+  {
+   "source": "arc-contact-pool-417",
+   "tag": "-2 4 0 0 1 5 0 0 0 5,ddd.s/^<###dv/Q>...<N/r#...#l/r#...#l/^ru##lF/r<.u.vl",
+   "filter": {
+    "status": "scored",
+    "rank": 10,
+    "op": 0,
+    "cl": 16,
+    "reset": 0,
+    "gt_open": 17,
+    "gt_close": 17,
+    "n": 2,
+    "win": 0,
+    "repeat": 1,
+    "old_timing": 4,
+    "setup": 0,
+    "pending": 0
+   },
+   "first_start_changes": [],
+   "start_diffs": 0,
+   "actual": {
+    "endpoints": [
+     16,
+     0
+    ],
+    "diffs": 0,
+    "ticks": [
+     17,
+     17
+    ],
+    "faces": [
+     ".........",
+     "QQQQ.QQQQ",
+     "........."
+    ]
+   },
+   "idle": true,
+   "entities": 0,
+   "unsupported": 0,
+   "comparison": {
+    "frames": 35,
+    "bad_frames": 0,
+    "diffs": 0,
+    "first": [],
+    "ticks": [
+     [
+      1,
+      17,
+      17
+     ],
+     [
+      1,
+      17,
+      17
+     ]
+    ]
+   },
+   "match": true
+  },
+  {
+   "source": "arc-twigs-creek-150",
+   "tag": "-2 4 1 0 1 5 0 0 1 i,eee<N/>Pxxxr./^I###<^/r.###.l/r.###.l/^Ru..l^/L<Qu.vl",
+   "filter": {
+    "status": "scored",
+    "rank": 10,
+    "op": 16,
+    "cl": 0,
+    "reset": 0,
+    "gt_open": 25,
+    "gt_close": 23,
+    "n": 2,
+    "win": 0,
+    "repeat": 1,
+    "old_timing": 12,
+    "setup": 0,
+    "pending": 0
+   },
+   "first_start_changes": [],
+   "start_diffs": 0,
+   "actual": {
+    "endpoints": [
+     16,
+     0
+    ],
+    "diffs": 0,
+    "ticks": [
+     25,
+     23
+    ],
+    "faces": [
+     "QQQQQQQQQ",
+     "....Q....",
+     "QQQQQQQQQ"
+    ]
+   },
+   "idle": true,
+   "entities": 0,
+   "unsupported": 0,
+   "comparison": {
+    "frames": 49,
+    "bad_frames": 0,
+    "diffs": 0,
+    "first": [],
+    "ticks": [
+     [
+      1,
+      25,
+      23
+     ],
+     [
+      1,
+      25,
+      23
+     ]
+    ]
+   },
+   "match": true
+  },
+  {
+   "source": "arc-twigs-pool-146",
+   "tag": "-2 4 0 0 1 5 0 0 0 L>ddd,Q/N4###DQ/^^...<N/r#...#l/r#...#l/^Ru##l^/L<Qu.vl",
+   "filter": {
+    "status": "scored",
+    "rank": 12,
+    "op": 16,
+    "cl": 0,
+    "reset": 2,
+    "gt_open": 23,
+    "gt_close": 23,
+    "n": 2,
+    "win": 0,
+    "repeat": 0,
+    "old_timing": 12,
+    "setup": 0,
+    "pending": 0
+   },
+   "first_start_changes": [],
+   "start_diffs": 0,
+   "actual": {
+    "endpoints": [
+     0,
+     16
+    ],
+    "diffs": 2,
+    "ticks": [
+     23,
+     23
+    ],
+    "faces": [
+     ".........",
+     "QQQQQQQQQ",
+     "....Q...."
+    ]
+   },
+   "idle": true,
+   "entities": 0,
+   "unsupported": 0,
+   "comparison": {
+    "frames": 47,
+    "bad_frames": 0,
+    "diffs": 0,
+    "first": [],
+    "ticks": [
+     [
+      1,
+      23,
+      23
+     ],
+     [
+      1,
+      23,
+      23
+     ]
+    ]
+   },
+   "match": true
+  }
+ ]
+}
