@@ -1,0 +1,101 @@
+{
+ "engine": "26.3",
+ "sha256": "c7d309934b6a6fea7eecfeb6bca39de902e1ed197759fc6ab59c6f63860dd0eb",
+ "schematic": "Quartz-3x3-54-Ferry-44-Java26.3.litematic",
+ "tests": [
+  {
+   "input": "lever",
+   "wall": "quartz_block",
+   "checked_wall": 160,
+   "timeline": [
+    {
+     "action": "close",
+     "first_permanent_gt": 36,
+     "idle_gt": 38
+    },
+    {
+     "action": "open",
+     "first_permanent_gt": 36,
+     "idle_gt": 38
+    },
+    {
+     "action": "close",
+     "first_permanent_gt": 36,
+     "idle_gt": 38
+    },
+    {
+     "action": "open",
+     "first_permanent_gt": 36,
+     "idle_gt": 38
+    },
+    {
+     "action": "close",
+     "first_permanent_gt": 36,
+     "idle_gt": 38
+    },
+    {
+     "action": "open",
+     "first_permanent_gt": 36,
+     "idle_gt": 38
+    },
+    {
+     "action": "close",
+     "first_permanent_gt": 36,
+     "idle_gt": 38
+    },
+    {
+     "action": "open",
+     "first_permanent_gt": 36,
+     "idle_gt": 38
+    }
+   ]
+  },
+  {
+   "input": "lever",
+   "wall": "obsidian",
+   "checked_wall": 160,
+   "timeline": [
+    {
+     "action": "close",
+     "first_permanent_gt": 36,
+     "idle_gt": 38
+    },
+    {
+     "action": "open",
+     "first_permanent_gt": 36,
+     "idle_gt": 38
+    },
+    {
+     "action": "close",
+     "first_permanent_gt": 36,
+     "idle_gt": 38
+    },
+    {
+     "action": "open",
+     "first_permanent_gt": 36,
+     "idle_gt": 38
+    },
+    {
+     "action": "close",
+     "first_permanent_gt": 36,
+     "idle_gt": 38
+    },
+    {
+     "action": "open",
+     "first_permanent_gt": 36,
+     "idle_gt": 38
+    },
+    {
+     "action": "close",
+     "first_permanent_gt": 36,
+     "idle_gt": 38
+    },
+    {
+     "action": "open",
+     "first_permanent_gt": 36,
+     "idle_gt": 38
+    }
+   ]
+  }
+ ]
+}

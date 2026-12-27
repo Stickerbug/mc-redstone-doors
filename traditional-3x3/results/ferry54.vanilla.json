@@ -1,0 +1,90 @@
+{
+ "version": "26.3",
+ "type": "official dedicated server, new flat world, tick rate 20",
+ "hold_gt_min": 50,
+ "cycles": 8,
+ "tests": [
+  [
+   "lever",
+   "closed",
+   63
+  ],
+  [
+   "lever",
+   "open",
+   108
+  ],
+  [
+   "lever",
+   "closed",
+   63
+  ],
+  [
+   "lever",
+   "open",
+   108
+  ],
+  [
+   "lever",
+   "closed",
+   63
+  ],
+  [
+   "lever",
+   "open",
+   108
+  ],
+  [
+   "lever",
+   "closed",
+   63
+  ],
+  [
+   "lever",
+   "open",
+   108
+  ],
+  [
+   "lever",
+   "closed",
+   63
+  ],
+  [
+   "lever",
+   "open",
+   108
+  ],
+  [
+   "lever",
+   "closed",
+   63
+  ],
+  [
+   "lever",
+   "open",
+   108
+  ],
+  [
+   "lever",
+   "closed",
+   63
+  ],
+  [
+   "lever",
+   "open",
+   108
+  ],
+  [
+   "lever",
+   "closed",
+   63
+  ],
+  [
+   "lever",
+   "open",
+   108
+  ]
+ ],
+ "input": "Only the built-in lever is changed by setblock. No other sources.",
+ "passed": true
+}

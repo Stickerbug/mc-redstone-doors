@@ -1,0 +1,48 @@
+{
+ "engine": "26.3",
+ "sha256": "34aa798488fec70cdf84addc97cc6551d9ce4f59e0e82c59ccb8b33f60f1b1d7",
+ "schematic": "Quartz-3x3-54-Ferry-Java26.3.litematic",
+ "cycles_each": 128,
+ "rows": [
+  [
+   0,
+   false,
+   "pass"
+  ],
+  [
+   0,
+   true,
+   "pass"
+  ],
+  [
+   90,
+   false,
+   "pass"
+  ],
+  [
+   90,
+   true,
+   "pass"
+  ],
+  [
+   180,
+   false,
+   "pass"
+  ],
+  [
+   180,
+   true,
+   "pass"
+  ],
+  [
+   270,
+   false,
+   "pass"
+  ],
+  [
+   270,
+   true,
+   "pass"
+  ]
+ ]
+}

@@ -1,0 +1,10 @@
+[package]
+name="ferry"
+edition="2024"
+version="0.1.0"
+
+[dependencies]
+redsim={path="../work/ferry-redsim/crates/redsim"}
+
+[profile.release]
+codegen-units=16

@@ -1,0 +1,173 @@
+{
+ "engine": "26.3",
+ "sha256": "c7d309934b6a6fea7eecfeb6bca39de902e1ed197759fc6ab59c6f63860dd0eb",
+ "schematic": "Quartz-3x3-54-Ferry-44-Java26.3.litematic",
+ "input": "lever",
+ "reload": true,
+ "cycles": 8,
+ "timeline": [
+  {
+   "action": "close",
+   "idle_gt": 38
+  },
+  {
+   "action": "open",
+   "idle_gt": 38
+  },
+  {
+   "action": "close",
+   "idle_gt": 38
+  },
+  {
+   "action": "open",
+   "idle_gt": 38
+  },
+  {
+   "action": "close",
+   "idle_gt": 38
+  },
+  {
+   "action": "open",
+   "idle_gt": 38
+  },
+  {
+   "action": "close",
+   "idle_gt": 38
+  },
+  {
+   "action": "open",
+   "idle_gt": 38
+  },
+  {
+   "action": "close",
+   "idle_gt": 38
+  },
+  {
+   "action": "open",
+   "idle_gt": 38
+  },
+  {
+   "action": "close",
+   "idle_gt": 38
+  },
+  {
+   "action": "open",
+   "idle_gt": 38
+  },
+  {
+   "action": "close",
+   "idle_gt": 38
+  },
+  {
+   "action": "open",
+   "idle_gt": 38
+  },
+  {
+   "action": "close",
+   "idle_gt": 38
+  },
+  {
+   "action": "open",
+   "idle_gt": 38
+  }
+ ],
+ "dimensions": [
+  6,
+  9,
+  1
+ ],
+ "volume": 54,
+ "extrema_point_action_tick_state": {
+  "x-": [
+   [
+    -1,
+    -3,
+    0
+   ],
+   0,
+   0,
+   "observer[facing=east,powered=false]"
+  ],
+  "x+": [
+   [
+    4,
+    -3,
+    0
+   ],
+   0,
+   0,
+   "dropper[facing=north,triggered=false]"
+  ],
+  "y-": [
+   [
+    -1,
+    -3,
+    0
+   ],
+   0,
+   0,
+   "observer[facing=east,powered=false]"
+  ],
+  "y+": [
+   [
+    -1,
+    5,
+    0
+   ],
+   0,
+   0,
+   "redstone_lamp[lit=false]"
+  ],
+  "z-": [
+   [
+    -1,
+    -3,
+    0
+   ],
+   0,
+   0,
+   "observer[facing=east,powered=false]"
+  ],
+  "z+": [
+   [
+    -1,
+    -3,
+    0
+   ],
+   0,
+   0,
+   "observer[facing=east,powered=false]"
+  ]
+ },
+ "tracked_all_ticks": true,
+ "full_envelope": [
+  [
+   -1,
+   -3,
+   0
+  ],
+  [
+   4,
+   5,
+   0
+  ],
+  [
+   6,
+   9,
+   1
+  ],
+  54
+ ],
+ "hallway_exclusion": [
+  [
+   0,
+   0,
+   0
+  ],
+  [
+   2,
+   2,
+   1
+  ]
+ ]
+}

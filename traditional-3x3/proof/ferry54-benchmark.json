@@ -1,0 +1,130 @@
+{
+  "budget_CPU_seconds_per_run": 107,
+  "unique_input_rows": 2681,
+  "slots": 1691,
+  "notes": "One run per random seed and method, loaded with the same inputs in the same order. Layout hash counts piston positions, directions, type, extension. Route hash counts actual moves of pistons and quartz including identity and pushing piston, without timestamps. Maps count ordered source-to-destination lists for successfully delivered quartz at both endpoints. maps7 requires at least seven in each half. stage 17 means first face exact, then eight of nine, stage 20 requires a detected repeated complete cycle. complete counts exact fast-model candidates. java_matches counts variants checked with Java for four lever changes. No claim of distinct mechanisms, global coverage or significance.",
+  "algorithms": {
+    "transit": {
+      "per_seed": [
+        {
+          "seed": 697,
+          "style": 2,
+          "cpu": 107.0078,
+          "tried": 289345,
+          "runs": 173783,
+          "mech": 27797,
+          "ctrl": 212,
+          "routes": 54274,
+          "success_masks": 3254,
+          "maps": 6706,
+          "maps7": 130,
+          "ends": 12421,
+          "stage": 17,
+          "loss": 12,
+          "complete": 0,
+          "per_sec": {
+            "mech": 259.766,
+            "routes": 507.197,
+            "maps": 62.668,
+            "maps7": 1.215,
+            "complete": 0.0
+          },
+          "java_matches": 0
+        },
+        {
+          "seed": 782,
+          "style": 3,
+          "cpu": 107.033,
+          "tried": 288260,
+          "runs": 174317,
+          "mech": 28818,
+          "ctrl": 215,
+          "routes": 54367,
+          "success_masks": 3218,
+          "maps": 6727,
+          "maps7": 137,
+          "ends": 12753,
+          "stage": 17,
+          "loss": 12,
+          "complete": 0,
+          "per_sec": {
+            "mech": 269.244,
+            "routes": 507.946,
+            "maps": 62.85,
+            "maps7": 1.28,
+            "complete": 0.0
+          },
+          "java_matches": 0
+        }
+      ],
+      "mean_per_sec": {
+        "mech": 264.505,
+        "routes": 507.572,
+        "maps": 62.759,
+        "maps7": 1.248,
+        "complete": 0.0
+      }
+    },
+    "ferry54": {
+      "per_seed": [
+        {
+          "seed": 697,
+          "style": 2,
+          "cpu": 107.0305,
+          "tried": 276214,
+          "runs": 172685,
+          "mech": 9473,
+          "ctrl": 189,
+          "routes": 49518,
+          "success_masks": 740,
+          "maps": 2355,
+          "maps7": 102,
+          "ends": 7256,
+          "stage": 17,
+          "loss": 12,
+          "complete": 0,
+          "per_sec": {
+            "mech": 88.507,
+            "routes": 462.653,
+            "maps": 22.003,
+            "maps7": 0.953,
+            "complete": 0.0
+          },
+          "java_matches": 0
+        },
+        {
+          "seed": 782,
+          "style": 3,
+          "cpu": 107.0347,
+          "tried": 281083,
+          "runs": 173731,
+          "mech": 9825,
+          "ctrl": 181,
+          "routes": 50690,
+          "success_masks": 740,
+          "maps": 2394,
+          "maps7": 105,
+          "ends": 7563,
+          "stage": 20,
+          "loss": 0,
+          "complete": 27,
+          "per_sec": {
+            "mech": 91.793,
+            "routes": 473.585,
+            "maps": 22.367,
+            "maps7": 0.981,
+            "complete": 0.252
+          },
+          "java_matches": 27
+        }
+      ],
+      "mean_per_sec": {
+        "mech": 90.15,
+        "routes": 468.119,
+        "maps": 22.185,
+        "maps7": 0.967,
+        "complete": 0.126
+      }
+    }
+  }
+}

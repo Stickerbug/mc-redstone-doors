@@ -1,0 +1,2729 @@
+{
+ "engine": "26.3",
+ "sha256": "c7d309934b6a6fea7eecfeb6bca39de902e1ed197759fc6ab59c6f63860dd0eb",
+ "schematic": "Quartz-3x3-54-Ferry-44-Java26.3.litematic",
+ "tests": 16,
+ "passed": 16,
+ "cases": [
+  {
+   "rotation": 0,
+   "mirrored": false,
+   "translation": [
+    0,
+    75,
+    0
+   ],
+   "initial_box": [
+    6,
+    9,
+    1
+   ],
+   "input": "lever[face=floor,facing=east,powered=false]",
+   "control": [
+    1,
+    80,
+    0
+   ],
+   "actions": [
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    }
+   ],
+   "errors": [],
+   "reloaded": [
+    1,
+    2
+   ],
+   "uses": 16,
+   "start": ".........",
+   "envelope": [
+    [
+     -1,
+     72,
+     0
+    ],
+    [
+     4,
+     80,
+     0
+    ],
+    [
+     6,
+     9,
+     1
+    ],
+    54
+   ],
+   "periods": [
+    2,
+    4,
+    6
+   ],
+   "block_periods": [
+    2,
+    4,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "rotation": 0,
+   "mirrored": false,
+   "translation": [
+    -6,
+    63,
+    7
+   ],
+   "initial_box": [
+    6,
+    9,
+    1
+   ],
+   "input": "lever[face=floor,facing=east,powered=false]",
+   "control": [
+    -5,
+    68,
+    7
+   ],
+   "actions": [
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    }
+   ],
+   "errors": [],
+   "reloaded": [
+    1,
+    2
+   ],
+   "uses": 16,
+   "start": ".........",
+   "envelope": [
+    [
+     -7,
+     60,
+     7
+    ],
+    [
+     -2,
+     68,
+     7
+    ],
+    [
+     6,
+     9,
+     1
+    ],
+    54
+   ],
+   "periods": [
+    2,
+    4,
+    6
+   ],
+   "block_periods": [
+    2,
+    4,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "rotation": 0,
+   "mirrored": true,
+   "translation": [
+    0,
+    75,
+    0
+   ],
+   "initial_box": [
+    6,
+    9,
+    1
+   ],
+   "input": "lever[face=floor,facing=east,powered=false]",
+   "control": [
+    -1,
+    80,
+    0
+   ],
+   "actions": [
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    }
+   ],
+   "errors": [],
+   "reloaded": [
+    1,
+    2
+   ],
+   "uses": 16,
+   "start": ".........",
+   "envelope": [
+    [
+     -4,
+     72,
+     0
+    ],
+    [
+     1,
+     80,
+     0
+    ],
+    [
+     6,
+     9,
+     1
+    ],
+    54
+   ],
+   "periods": [
+    2,
+    4,
+    6
+   ],
+   "block_periods": [
+    2,
+    4,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "rotation": 0,
+   "mirrored": true,
+   "translation": [
+    -6,
+    63,
+    7
+   ],
+   "initial_box": [
+    6,
+    9,
+    1
+   ],
+   "input": "lever[face=floor,facing=east,powered=false]",
+   "control": [
+    -7,
+    68,
+    7
+   ],
+   "actions": [
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    }
+   ],
+   "errors": [],
+   "reloaded": [
+    1,
+    2
+   ],
+   "uses": 16,
+   "start": ".........",
+   "envelope": [
+    [
+     -10,
+     60,
+     7
+    ],
+    [
+     -5,
+     68,
+     7
+    ],
+    [
+     6,
+     9,
+     1
+    ],
+    54
+   ],
+   "periods": [
+    2,
+    4,
+    6
+   ],
+   "block_periods": [
+    2,
+    4,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "rotation": 90,
+   "mirrored": false,
+   "translation": [
+    0,
+    75,
+    0
+   ],
+   "initial_box": [
+    1,
+    9,
+    6
+   ],
+   "input": "lever[face=floor,facing=east,powered=false]",
+   "control": [
+    0,
+    80,
+    1
+   ],
+   "actions": [
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    }
+   ],
+   "errors": [],
+   "reloaded": [
+    1,
+    2
+   ],
+   "uses": 16,
+   "start": ".........",
+   "envelope": [
+    [
+     0,
+     72,
+     -1
+    ],
+    [
+     0,
+     80,
+     4
+    ],
+    [
+     1,
+     9,
+     6
+    ],
+    54
+   ],
+   "periods": [
+    2,
+    4,
+    6
+   ],
+   "block_periods": [
+    2,
+    4,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "rotation": 90,
+   "mirrored": false,
+   "translation": [
+    -6,
+    63,
+    7
+   ],
+   "initial_box": [
+    1,
+    9,
+    6
+   ],
+   "input": "lever[face=floor,facing=east,powered=false]",
+   "control": [
+    -6,
+    68,
+    8
+   ],
+   "actions": [
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    }
+   ],
+   "errors": [],
+   "reloaded": [
+    1,
+    2
+   ],
+   "uses": 16,
+   "start": ".........",
+   "envelope": [
+    [
+     -6,
+     60,
+     6
+    ],
+    [
+     -6,
+     68,
+     11
+    ],
+    [
+     1,
+     9,
+     6
+    ],
+    54
+   ],
+   "periods": [
+    2,
+    4,
+    6
+   ],
+   "block_periods": [
+    2,
+    4,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "rotation": 90,
+   "mirrored": true,
+   "translation": [
+    0,
+    75,
+    0
+   ],
+   "initial_box": [
+    1,
+    9,
+    6
+   ],
+   "input": "lever[face=floor,facing=east,powered=false]",
+   "control": [
+    0,
+    80,
+    -1
+   ],
+   "actions": [
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    }
+   ],
+   "errors": [],
+   "reloaded": [
+    1,
+    2
+   ],
+   "uses": 16,
+   "start": ".........",
+   "envelope": [
+    [
+     0,
+     72,
+     -4
+    ],
+    [
+     0,
+     80,
+     1
+    ],
+    [
+     1,
+     9,
+     6
+    ],
+    54
+   ],
+   "periods": [
+    2,
+    4,
+    6
+   ],
+   "block_periods": [
+    2,
+    4,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "rotation": 90,
+   "mirrored": true,
+   "translation": [
+    -6,
+    63,
+    7
+   ],
+   "initial_box": [
+    1,
+    9,
+    6
+   ],
+   "input": "lever[face=floor,facing=east,powered=false]",
+   "control": [
+    -6,
+    68,
+    6
+   ],
+   "actions": [
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    }
+   ],
+   "errors": [],
+   "reloaded": [
+    1,
+    2
+   ],
+   "uses": 16,
+   "start": ".........",
+   "envelope": [
+    [
+     -6,
+     60,
+     3
+    ],
+    [
+     -6,
+     68,
+     8
+    ],
+    [
+     1,
+     9,
+     6
+    ],
+    54
+   ],
+   "periods": [
+    2,
+    4,
+    6
+   ],
+   "block_periods": [
+    2,
+    4,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "rotation": 180,
+   "mirrored": false,
+   "translation": [
+    0,
+    75,
+    0
+   ],
+   "initial_box": [
+    6,
+    9,
+    1
+   ],
+   "input": "lever[face=floor,facing=east,powered=false]",
+   "control": [
+    -1,
+    80,
+    0
+   ],
+   "actions": [
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    }
+   ],
+   "errors": [],
+   "reloaded": [
+    1,
+    2
+   ],
+   "uses": 16,
+   "start": ".........",
+   "envelope": [
+    [
+     -4,
+     72,
+     0
+    ],
+    [
+     1,
+     80,
+     0
+    ],
+    [
+     6,
+     9,
+     1
+    ],
+    54
+   ],
+   "periods": [
+    2,
+    4,
+    6
+   ],
+   "block_periods": [
+    2,
+    4,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "rotation": 180,
+   "mirrored": false,
+   "translation": [
+    -6,
+    63,
+    7
+   ],
+   "initial_box": [
+    6,
+    9,
+    1
+   ],
+   "input": "lever[face=floor,facing=east,powered=false]",
+   "control": [
+    -7,
+    68,
+    7
+   ],
+   "actions": [
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    }
+   ],
+   "errors": [],
+   "reloaded": [
+    1,
+    2
+   ],
+   "uses": 16,
+   "start": ".........",
+   "envelope": [
+    [
+     -10,
+     60,
+     7
+    ],
+    [
+     -5,
+     68,
+     7
+    ],
+    [
+     6,
+     9,
+     1
+    ],
+    54
+   ],
+   "periods": [
+    2,
+    4,
+    6
+   ],
+   "block_periods": [
+    2,
+    4,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "rotation": 180,
+   "mirrored": true,
+   "translation": [
+    0,
+    75,
+    0
+   ],
+   "initial_box": [
+    6,
+    9,
+    1
+   ],
+   "input": "lever[face=floor,facing=east,powered=false]",
+   "control": [
+    1,
+    80,
+    0
+   ],
+   "actions": [
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    }
+   ],
+   "errors": [],
+   "reloaded": [
+    1,
+    2
+   ],
+   "uses": 16,
+   "start": ".........",
+   "envelope": [
+    [
+     -1,
+     72,
+     0
+    ],
+    [
+     4,
+     80,
+     0
+    ],
+    [
+     6,
+     9,
+     1
+    ],
+    54
+   ],
+   "periods": [
+    2,
+    4,
+    6
+   ],
+   "block_periods": [
+    2,
+    4,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "rotation": 180,
+   "mirrored": true,
+   "translation": [
+    -6,
+    63,
+    7
+   ],
+   "initial_box": [
+    6,
+    9,
+    1
+   ],
+   "input": "lever[face=floor,facing=east,powered=false]",
+   "control": [
+    -5,
+    68,
+    7
+   ],
+   "actions": [
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    }
+   ],
+   "errors": [],
+   "reloaded": [
+    1,
+    2
+   ],
+   "uses": 16,
+   "start": ".........",
+   "envelope": [
+    [
+     -7,
+     60,
+     7
+    ],
+    [
+     -2,
+     68,
+     7
+    ],
+    [
+     6,
+     9,
+     1
+    ],
+    54
+   ],
+   "periods": [
+    2,
+    4,
+    6
+   ],
+   "block_periods": [
+    2,
+    4,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "rotation": 270,
+   "mirrored": false,
+   "translation": [
+    0,
+    75,
+    0
+   ],
+   "initial_box": [
+    1,
+    9,
+    6
+   ],
+   "input": "lever[face=floor,facing=east,powered=false]",
+   "control": [
+    0,
+    80,
+    -1
+   ],
+   "actions": [
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    }
+   ],
+   "errors": [],
+   "reloaded": [
+    1,
+    2
+   ],
+   "uses": 16,
+   "start": ".........",
+   "envelope": [
+    [
+     0,
+     72,
+     -4
+    ],
+    [
+     0,
+     80,
+     1
+    ],
+    [
+     1,
+     9,
+     6
+    ],
+    54
+   ],
+   "periods": [
+    2,
+    4,
+    6
+   ],
+   "block_periods": [
+    2,
+    4,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "rotation": 270,
+   "mirrored": false,
+   "translation": [
+    -6,
+    63,
+    7
+   ],
+   "initial_box": [
+    1,
+    9,
+    6
+   ],
+   "input": "lever[face=floor,facing=east,powered=false]",
+   "control": [
+    -6,
+    68,
+    6
+   ],
+   "actions": [
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    }
+   ],
+   "errors": [],
+   "reloaded": [
+    1,
+    2
+   ],
+   "uses": 16,
+   "start": ".........",
+   "envelope": [
+    [
+     -6,
+     60,
+     3
+    ],
+    [
+     -6,
+     68,
+     8
+    ],
+    [
+     1,
+     9,
+     6
+    ],
+    54
+   ],
+   "periods": [
+    2,
+    4,
+    6
+   ],
+   "block_periods": [
+    2,
+    4,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "rotation": 270,
+   "mirrored": true,
+   "translation": [
+    0,
+    75,
+    0
+   ],
+   "initial_box": [
+    1,
+    9,
+    6
+   ],
+   "input": "lever[face=floor,facing=east,powered=false]",
+   "control": [
+    0,
+    80,
+    1
+   ],
+   "actions": [
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    }
+   ],
+   "errors": [],
+   "reloaded": [
+    1,
+    2
+   ],
+   "uses": 16,
+   "start": ".........",
+   "envelope": [
+    [
+     0,
+     72,
+     -1
+    ],
+    [
+     0,
+     80,
+     4
+    ],
+    [
+     1,
+     9,
+     6
+    ],
+    54
+   ],
+   "periods": [
+    2,
+    4,
+    6
+   ],
+   "block_periods": [
+    2,
+    4,
+    6
+   ],
+   "passed": true
+  },
+  {
+   "rotation": 270,
+   "mirrored": true,
+   "translation": [
+    -6,
+    63,
+    7
+   ],
+   "initial_box": [
+    1,
+    9,
+    6
+   ],
+   "input": "lever[face=floor,facing=east,powered=false]",
+   "control": [
+    -6,
+    68,
+    8
+   ],
+   "actions": [
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 9,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 41,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 107,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 241,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 18,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 11,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    },
+    {
+     "was_waited": 62,
+     "settled": 38,
+     "face": "QQQQQQQQQ",
+     "visible": 36,
+     "delta": 26
+    },
+    {
+     "was_waited": 128,
+     "settled": 38,
+     "face": ".........",
+     "visible": 36,
+     "delta": 0
+    }
+   ],
+   "errors": [],
+   "reloaded": [
+    1,
+    2
+   ],
+   "uses": 16,
+   "start": ".........",
+   "envelope": [
+    [
+     -6,
+     60,
+     6
+    ],
+    [
+     -6,
+     68,
+     11
+    ],
+    [
+     1,
+     9,
+     6
+    ],
+    54
+   ],
+   "periods": [
+    2,
+    4,
+    6
+   ],
+   "block_periods": [
+    2,
+    4,
+    6
+   ],
+   "passed": true
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "engine": "26.3",
+ "sha256": "c7d309934b6a6fea7eecfeb6bca39de902e1ed197759fc6ab59c6f63860dd0eb",
+ "schematic": "Quartz-3x3-54-Ferry-44-Java26.3.litematic",
+ "placement": "x,z in -8..7 inclusive, one offset per in-chunk position per transform. Height index (16*x+z+3*r+5*b) mod 13. Direct use of lever. Close and reopen once each.",
+ "heights": [
+  -57,
+  -35,
+  -1,
+  0,
+  1,
+  16,
+  71,
+  80,
+  143,
+  201,
+  255,
+  301,
+  309
+ ],
+ "rows": [
+  {
+   "turn": 0,
+   "mirror": false,
+   "passed": 256,
+   "tests": 256
+  },
+  {
+   "turn": 90,
+   "mirror": false,
+   "passed": 256,
+   "tests": 256
+  },
+  {
+   "turn": 180,
+   "mirror": false,
+   "passed": 256,
+   "tests": 256
+  },
+  {
+   "turn": 270,
+   "mirror": false,
+   "passed": 256,
+   "tests": 256
+  },
+  {
+   "turn": 0,
+   "mirror": true,
+   "passed": 256,
+   "tests": 256
+  },
+  {
+   "turn": 90,
+   "mirror": true,
+   "passed": 256,
+   "tests": 256
+  },
+  {
+   "turn": 180,
+   "mirror": true,
+   "passed": 256,
+   "tests": 256
+  },
+  {
+   "turn": 270,
+   "mirror": true,
+   "passed": 256,
+   "tests": 256
+  }
+ ],
+ "failures": [],
+ "passed": 2048,
+ "tests": 2048
+}

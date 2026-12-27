@@ -15,7 +15,7 @@ def plus(p, q, n=1):
     return tuple(a + n * b for a, b in zip(p, q))
 
 
-def server(d, cycles=3, hold=50, closed_map=None, open_clicks=()):
+def server(d, cycles=3, hold=50, closed_map=None, open_clicks=(), lever_only=False):
     if len(open_clicks) % 2 or any(
         t <= s for t, s in zip(open_clicks, (0, *open_clicks))
     ):
@@ -165,14 +165,22 @@ max-players=1
                 result["open_input_toggles_gt"] = [0, *open_clicks]
                 result["clock"] = "vanilla tick freeze and tick step"
             L = lever(d)
-            for mode in ["repeater"]:
+            if lever_only and open_clicks:
+                raise ValueError("Single toggle required")
+            for mode in ["lever"] if lever_only else ["repeater"]:
                 blocks = d.copy()
-                blocks[L] = "stone"
-                blocks[plus(L, (0, 0, -1))] = (
-                    "repeater[facing=north,delay=1,locked=false,powered=false]"
-                )
-                blocks[plus(L, (0, -1, -1))] = "glass"
-                power = plus(L, (0, 0, -2))
+                if lever_only:
+                    power = L
+                    result["input"] = (
+                        "Only the built-in lever is changed by setblock. No other sources."
+                    )
+                else:
+                    blocks[L] = "stone"
+                    blocks[plus(L, (0, 0, -1))] = (
+                        "repeater[facing=north,delay=1,locked=false,powered=false]"
+                    )
+                    blocks[plus(L, (0, -1, -1))] = "glass"
+                    power = plus(L, (0, 0, -2))
                 cmds(
                     "fill -13 66 -6 13 96 6 air strict",
                     *[f"setblock {xyz(pt)} {v} strict" for pt, v in blocks.items()],
@@ -181,12 +189,16 @@ max-players=1
                 check(blocks)
                 for i in range(cycles * 2):
                     closed = i % 2 == 0
-                    cmds(
-                        "setblock "
-                        + xyz(power)
-                        + " "
-                        + ("redstone_block" if closed else "air")
-                    )
+                    if lever_only:
+                        state = (closed_map if closed else d)[L]
+                        cmds("setblock " + xyz(L) + " " + state)
+                    else:
+                        cmds(
+                            "setblock "
+                            + xyz(power)
+                            + " "
+                            + ("redstone_block" if closed else "air")
+                        )
                     if open_clicks:
                         last = 0
                         if not closed:
@@ -224,6 +236,11 @@ max-players=1
                                 for z in range(-2, 4)
                             }
                         )
+                    if lever_only:
+                        req[L] = state
+                        for x in range(-2, 5):
+                            for y in range(-3, 6):
+                                req.setdefault((x, y, 0), "air")
                     check(req)
                     result["tests"].append(
                         [mode, "closed" if closed else "open", len(req)]
@@ -250,6 +267,7 @@ if __name__ == "__main__":
         load(f),
         cycles=int(sys.argv[2]) if len(sys.argv) > 2 else 4,
         closed_map=load(f.with_name(f.stem + "-closed.json")),
+        lever_only="--lever" in sys.argv,
     )
     from verify import atomic
 

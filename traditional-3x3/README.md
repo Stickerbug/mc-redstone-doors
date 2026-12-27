@@ -1,6 +1,29 @@
 # 单输入传统 3×3 活塞门
 
-[搜索复盘与可复现实验](REVIEW.zh.md)记录了局部评分为何会漏掉有效的组合、固定布局的收纳上限，以及如何检查原版复位。项目仍未验证小于 56 格的无实体单输入完整门。
+## 6×9×1 版本
+
+Java 26.3，整个运动范围和拉杆都在 54 格内。关门为九块普通石英，开门通道净空。无需实体、黏液块、蜂蜜块、外部红石输入或手动补更新。投影保存为开门状态。顶部拉杆通电关门，断电开门。两程门洞均在第 36 游戏刻稳定，整机第 38 刻静止。建议间隔至少两秒（20 TPS）。左下红石粉保留十字形，投掷器保持空置。
+
+| 投影 | 用料含拉杆 | 空投掷器 | 验证数据前缀 |
+|---|---:|---:|---|
+| [精简版，推荐](export/Quartz-3x3-54-Ferry-44-Java26.3.litematic) | 44 | 2 | ferry44 |
+| [初版](export/Quartz-3x3-54-Ferry-Java26.3.litematic) | 45 | 3 | ferry54 |
+
+两版各自通过了 [2,048 组区块内位置测试](results/ferry44.tiles.json)、[240 组红石粉更新顺序代表位置](results/ferry44.direct.orders.json)、[四向及镜像各 128 轮](results/ferry44.cycles.json)、[逐件搭建](results/ferry44.build.json)、[重载及等候](results/ferry44.stress.json)、[玩家交互与通行](results/ferry44.player.json)和[独立服务端 8 轮](results/ferry44.vanilla.json)。链接指向精简版。独立服务端用命令切换原装拉杆状态，玩家交互测试用服务端生存玩家空手点击。有限试验只覆盖受测条件，不代表任意环境或纪录认证。
+
+[搜索器、输入集和复现方法](ferry/) · [早期搜索复盘](REVIEW.zh.md)。另修复了 driver48 长脉冲过早结束和空程序读回错列，外部端口试验单列。
+
+安装下文的 Python 依赖后，在本目录执行第一行即可离线检查两份投影及其测试记录。其余命令用于原版复测，会重写对应报告。独立服务端还需依照文末说明接受协议。
+
+```sh
+python3 review/ferry_check.py
+bash setup.sh
+python3 review/ferry_check.py results/ferry44.json export/Quartz-3x3-54-Ferry-44-Java26.3.litematic build audit stress hall player tiles cycles
+python3 sweep.py ferry44 direct
+python3 dedicated.py results/ferry44.json 8 --lever
+```
+
+## 7×8×1 版本
 
 三版均使用 11 只黏性活塞，门面为 9 块石英，无黏液块、蜂蜜块和实体。投影保存为开门、断电状态。顶部拉杆通电关门，等待复位后再切换，投掷器保持空置。
 
@@ -18,7 +41,7 @@ n40 开门时左上内框露出一个侦测器。两版无粉门有朝外观察�
 
 ## 验证范围
 
-- [results](results/) 下每个前缀对应一种设计。文件名无后缀、带 `-closed` 的 JSON 分别为开门与闭门状态。门洞左下角为原点，向上为 y 正方向。设计基于 vjeux 的 e78s，改动与许可见[实验记录](RESEARCH.md)。
+- [results](results/) 下每个前缀对应一种设计。文件名无后缀、带 `-closed` 的 JSON 分别为开门与闭门状态。门洞左下角为原点，向上为 y 正方向。以下三版设计基于 vjeux 的 e78s，改动与许可见[实验记录](RESEARCH.md)。
 - `audit` 和 `hall` 记录逐刻包围盒、复位、重载及石英和黑曜石走廊。 `build` 记录物品放置和临时支撑。 `player` 使用服务端生存玩家空手交互和碰撞测试，未启动图形客户端。
 - 每版 `stress` 覆盖四个旋转、镜像与否、直接和远程两种输入，共 16 组，每组 64 轮。`matrix` 另测 72 组位置与输入组合。
 - 两版无粉门的 `tiles` 各测 4096 组，覆盖 16×16 区块内坐标、四向、镜像和两种输入，高度分散取样。q56 的两份 `orders` 各测 968 个真实位置，覆盖默认红石粉邻居顺序模型中的四向各 2²⁰ 种余数。有限覆盖不能证明任意世界坐标均成立。

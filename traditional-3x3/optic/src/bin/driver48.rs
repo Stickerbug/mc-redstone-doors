@@ -134,25 +134,25 @@ fn step(
     let mut r = ResultC::default();
     let mut prev = 0;
     let mut last = String::new();
-    if !w.use_block(b.w) {
+    let finish = earliest_idle(ext);
+    if finish > 100 || !w.use_block(b.w) {
         return None;
     }
     let mut z = 0u32;
-    let len = ext.iter().copied().map(|z| z >> 4).max().unwrap_or(0) as u8;
     for t in 1..=100 {
-        if t <= len + 5 {
+        if u16::from(t) <= finish {
             for &key in ext {
                 if key == 0 {
                     continue;
                 }
-                let when = (key >> 4) as u8;
+                let when = key >> 4;
                 let m = (key & 7) as usize;
                 let (x, h) = MOTOR[m];
                 let a = b.p(x, h).offset(0, 0, 1);
-                if t == when {
+                if u16::from(t) == when {
                     w.set_block(a, fill("B"), 3);
                 }
-                if t == when + if key & 8 == 0 { 2 } else { 5 } {
+                if u16::from(t) == release_tick(key) {
                     w.set_block(a, B::Air, 3);
                 }
             }
@@ -292,7 +292,13 @@ fn step(
                 z |= 128;
             }
         }
-        if t >= len + 2 && w.idle() {
+        if u16::from(t) >= finish && w.idle() {
+            for &key in ext.iter().filter(|&&k| k != 0) {
+                let (x, h) = MOTOR[(key & 7) as usize];
+                if w.get(b.p(x, h).offset(0, 0, 1)) != B::Air {
+                    return None;
+                }
+            }
             r.t = t;
             break;
         }
@@ -358,7 +364,23 @@ struct Trial {
     g: Gene,
     p: [[u16; 14]; 2],
 }
+fn release_tick(key: u16) -> u16 {
+    (key >> 4) + if key & 8 == 0 { 2 } else { 5 }
+}
+// The world can be idle with a source still present. An earlier long
+// pulse can also outlast a later short one. Keep the empty case at 2.
+fn earliest_idle(ext: &[u16; 14]) -> u16 {
+    ext.iter()
+        .copied()
+        .filter(|&k| k != 0)
+        .map(release_tick)
+        .max()
+        .unwrap_or(2)
+}
 fn sign(a: &[u16; 14]) -> String {
+    if a.iter().all(|&k| k == 0) {
+        return "-".into();
+    }
     a.iter()
         .filter(|&&e| e != 0)
         .map(|&k| {
@@ -382,20 +404,25 @@ fn usual(t: u16, period: u16) -> [[u16; 14]; 2] {
     l
 }
 fn parseit(s: &str) -> [u16; 14] {
+    parse_program(s).unwrap_or_else(|| panic!("invalid pulse program {s:?}"))
+}
+fn parse_program(s: &str) -> Option<[u16; 14]> {
     let mut a = [0; 14];
     if s == "-" || s.is_empty() {
-        return a;
+        return Some(a);
     }
     for (j, p) in s.split(',').enumerate() {
-        let k = p.as_bytes()[0];
-        let i = "AKYIHT"
-            .as_bytes()
+        let k = *p.as_bytes().first()?;
+        let i = b"AKYIHT"
             .iter()
-            .position(|&u| u == k.to_ascii_uppercase())
-            .unwrap() as u16;
-        a[j] = p[1..].parse::<u16>().unwrap() * 16 + i + if k.is_ascii_lowercase() { 8 } else { 0 };
+            .position(|&u| u == k.to_ascii_uppercase())? as u16;
+        let start = p[1..].parse::<u16>().ok()?;
+        if start == 0 {
+            return None;
+        }
+        *a.get_mut(j)? = start.checked_mul(16)? + i + if k.is_ascii_lowercase() { 8 } else { 0 };
     }
-    a
+    Some(a)
 }
 fn profile(p: &[[u16; 14]; 2]) -> (usize, usize, usize) {
     let mut bits = 0usize;
@@ -407,6 +434,28 @@ fn profile(p: &[[u16; 14]; 2]) -> (usize, usize, usize) {
         }
     }
     (bits, n, bits.count_ones() as usize)
+}
+fn parse_seed(line: &str) -> Option<Trial> {
+    // Old output wrote an empty field for each missing program. Recover
+    // it only if the original delimiters and profile still agree.
+    let parse = |v: Vec<&str>, legacy: bool| {
+        if v.len() < 7 || v[3].len() != 23 || !v[3].is_ascii() {
+            return None;
+        }
+        let p = [parse_program(v[4])?, parse_program(v[5])?];
+        if legacy {
+            if !v[4].is_empty() && !v[5].is_empty() {
+                return None;
+            }
+            let expected = (v[6].parse().ok()?, v[2].parse().ok()?, v[1].parse().ok()?);
+            if profile(&p) != expected {
+                return None;
+            }
+        }
+        Some(Trial { g: enc(v[3]), p })
+    };
+    parse(line.split_whitespace().take(7).collect(), false)
+        .or_else(|| parse(line.split(' ').take(7).collect(), true))
 }
 fn main() {
     let a = env::args().collect::<Vec<_>>();
@@ -439,13 +488,14 @@ fn main() {
         };
         seeds = vec![init];
     } else if a.len() > 4 {
-        for l in fs::read_to_string(&a[4]).unwrap().lines() {
-            let v: Vec<&str> = l.split_whitespace().collect();
-            if v.len() > 6 {
-                seeds.push(Trial {
-                    g: enc(v[3]),
-                    p: [parseit(v[4]), parseit(v[5])],
-                });
+        for (i, l) in fs::read_to_string(&a[4]).unwrap().lines().enumerate() {
+            if l.trim().is_empty() {
+                continue;
+            }
+            if let Some(seed) = parse_seed(l) {
+                seeds.push(seed)
+            } else {
+                eprintln!("{}:{} skipped malformed or ambiguous seed", a[4], i + 1);
             }
         }
     }
@@ -597,7 +647,7 @@ fn main() {
                 if k >> 4 <= end[o] {
                     good = false;
                 }
-                end[o] = (k >> 4) + if k & 8 == 0 { 2 } else { 5 };
+                end[o] = release_tick(k);
             }
         }
         if !good || !seen.insert(v) {
@@ -688,4 +738,75 @@ fn main() {
         "end {n} solutions {solutions} best {best} {:?}",
         start.elapsed()
     );
+}
+#[cfg(test)]
+mod driver_tests {
+    use super::*;
+    const BOARD: &str = ".>vF>>>v.^..sQv.L<<<L<L";
+
+    #[test]
+    fn idle_must_wait_for_every_release() {
+        for (s, end) in [
+            ("-", 2),
+            ("A17", 19),
+            ("a17", 22),
+            ("a17,Y18", 22),
+            ("y17,A21", 23),
+            ("y17,A26,Y31,A33,Y38,A48", 50),
+            ("t95", 100),
+            ("t96", 101),
+            ("H256", 258),
+        ] {
+            assert_eq!(earliest_idle(&parseit(s)), end, "{s}");
+        }
+    }
+    #[test]
+    fn legacy_long_tail_and_empty_row() {
+        let line = "30 3 7 .Q.r^.vQF.s^sQvL<<<<<<N A13,T18,a25,T37,a43 I37,A49 41 207 45 53";
+        let p = parse_seed(line).unwrap().p;
+        assert_eq!(earliest_idle(&p[0]), 48);
+        assert_eq!(earliest_idle(&p[1]), 51);
+        let empty = "42 0 0 .N>>vF>Q.^s^sQvL<<<<<<N   0 126 28 32";
+        assert_eq!(parse_seed(empty).unwrap().p, [[0; 14]; 2]);
+    }
+    #[test]
+    fn programs_round_trip_in_both_columns() {
+        for cl in ["-", "A12,t21,A25,Y49,Y53"] {
+            for op in ["-", "y17,A26,Y31,A33,Y38,A48"] {
+                let p = [parseit(cl), parseit(op)];
+                let (mask, n, ports) = profile(&p);
+                let row = format!(
+                    "0 {ports} {n} {BOARD} {} {} {mask} 54 60 60",
+                    sign(&p[0]),
+                    sign(&p[1])
+                );
+                assert_eq!(row.split_whitespace().count(), 10);
+                let tr = parse_seed(&row).unwrap();
+                assert_eq!(tr.g, enc(BOARD));
+                assert_eq!(tr.p, p);
+                assert_eq!(sign(&tr.p[0]), cl);
+                assert_eq!(sign(&tr.p[1]), op);
+                let old = row.replace('-', "");
+                assert_eq!(parse_seed(&old).unwrap().p, p);
+                if cl == "-" || op == "-" {
+                    let collapsed = old.split_whitespace().collect::<Vec<_>>().join(" ");
+                    assert!(parse_seed(&collapsed).is_none());
+                }
+            }
+        }
+    }
+    #[test]
+    fn damaged_seeds_do_not_shift_columns() {
+        for s in [
+            "0",
+            "Z9",
+            "t0",
+            "A4096",
+            "T5,,A3",
+            "A1,A2,A3,A4,A5,A6,A7,A8,A9,A10,A11,A12,A13,A14,A15",
+        ] {
+            assert!(parse_program(s).is_none(), "{s}");
+        }
+        assert!(parse_seed(&format!("0 2 2 {BOARD}  A7 1 0 7 9")).is_none());
+    }
 }

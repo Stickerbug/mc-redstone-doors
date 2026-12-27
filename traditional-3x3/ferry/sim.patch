@@ -1,0 +1,111 @@
+--- a/crates/redsim/src/behavior.rs
++++ b/crates/redsim/src/behavior.rs
+@@ -674,0 +675 @@
++        Block::Pane{kind,north,east,south,west,..} if kind>=18=>crate::pane::wall_boxes(kind,north,east,south,west),
+--- a/crates/redsim/src/block.rs
++++ b/crates/redsim/src/block.rs
+@@ -914 +914 @@
+-            Block::Pane { kind, .. } => Kind::Pane(kind),
++            Block::Pane { kind, .. } => Kind::Pane(kind.min(18)),
+@@ -1369,0 +1370,10 @@
++            "cobblestone_wall" => {
++                let arms=["north","east","south","west"].map(|d|get(d).unwrap_or("none"));
++                if bool_of("waterlogged",false)? || arms.iter().any(|a|!matches!(*a,"low"|"tall"|"none")){
++                    return Err("only a dry cobblestone wall is supported".into())
++                }
++                let [north,east,south,west]=arms.map(|a|a!="none");
++                let mut k=if bool_of("up",true)?{16}else{0};
++                for (i,arm) in arms.iter().enumerate(){ if *arm=="tall"{k|=1<<i;} }
++                Block::Pane {kind:18+k,north,east,south,west,waterlogged:false}
++            }
+@@ -1597,0 +1608,5 @@
++            Block::Pane {kind,north,east,south,west,..} if kind>=18 => {
++                let k=kind-18;
++                let a=|v:bool,mask:u8|if v{if k&mask!=0{"tall"}else{"low"}}else{"none"};
++                write!(f,"minecraft:cobblestone_wall[east={},north={},south={},up={},waterlogged=false,west={}]",a(east,2),a(north,1),a(south,4),k&16!=0,a(west,8))
++            }
+--- a/crates/redsim/src/pane.rs
++++ b/crates/redsim/src/pane.rs
+@@ -60 +60 @@
+-    kind != IRON_BARS
++    kind < IRON_BARS
+@@ -111,0 +112,18 @@
++    if kind>=18 {
++        if d==Dir::Down {return s}
++        let (mut n,mut e,mut a,mut b)=(north,east,south,west);
++        if d.is_horizontal(){
++            let c=matches!(ns, Block::Pane{..})||
++                 matches!(ns,Block::FenceGate{facing,..} if facing.axis()==d.clockwise().axis())||
++                 !crate::behavior::exception_for_connection(&ns)&&crate::behavior::sturdy(w,&ns,np,d.opposite(),crate::behavior::Support::Full);
++            match d{Dir::North=>n=c,Dir::South=>a=c,Dir::East=>e=c,Dir::West=>b=c,_=>{}}
++        }
++        let above=p.rel(Dir::Up);let v=w.get(above);
++        let (cover,center)=wall_cover(w,v,above);
++        let tall=cover & (n as u8 + 2*e as u8 + 4*a as u8 + 8*b as u8);
++        let stacked=matches!(v,Block::Pane{kind:34..,..});
++        let override_post=matches!(v,Block::Torch{..}|Block::PlainTorch{..}|Block::Tripwire{..}|Block::WallBanner{..}|Block::Plate{..});
++        let up=stacked||(!n&&!e&&!a&&!b)||n!=a||e!=b||
++            ((tall&5!=5 && tall&10!=10) && (center||override_post));
++        return Block::Pane{kind:18+tall+16*up as u8,north:n,east:e,south:a,west:b,waterlogged:false}
++    }
+@@ -122,0 +141,28 @@
++
++// Collision mask, projected on the face immediately above the wall.
++// Sample only the two central 2/16-wide strips in the integer-grid palette.
++fn wall_cover(w:&World,v:Block,p:BlockPos)->(u8,bool){
++    use crate::piston::shape;
++    if v==Block::Air{return (0,false)}
++    let boxes=if matches!(v,Block::MovingPiston{..}){shape::moving(w,p)}else{shape::block_shape(v)};
++    let cell=|x:i32,z:i32|boxes.iter().any(|b|{
++        let [x0,x1,y0,y1,z0,z1]=b.0;
++        y0<=0&&y1>0&&x0<=x&&x<x1&&z0<=z&&z<z1
++    });
++    let c=(7..9).all(|x|(7..9).all(|z|cell(x,z)));
++    if !c{return (0,false)}
++    let n=(0..7).all(|z|cell(7,z)&&cell(8,z));
++    let s=(9..16).all(|z|cell(7,z)&&cell(8,z));
++    let e=(9..16).all(|x|cell(x,7)&&cell(x,8));
++    let a=(0..7).all(|x|cell(x,7)&&cell(x,8));
++    (n as u8+2*e as u8+4*s as u8+8*a as u8,true)
++}
++pub fn wall_boxes(kind:u8,n:bool,e:bool,s:bool,w:bool)->Vec<[i32;6]>{
++   let mut v=Vec::with_capacity(5);
++   if (kind-18)&16!=0{v.push([4,12,0,24,4,12])}
++   if n{v.push([5,11,0,24,0,11])}
++   if s{v.push([5,11,0,24,5,16])}
++   if e{v.push([5,16,0,24,5,11])}
++   if w{v.push([0,11,0,24,5,11])}
++   v
++}
+--- a/crates/redsim/src/piston/base.rs
++++ b/crates/redsim/src/piston/base.rs
+@@ -38,0 +39 @@
++    if w.log_writes { println!("C {} {} {} {} {:?} {} {}",w.time,p.x,p.y,p.z,facing,extended as u8,extend as u8); }
+@@ -42 +43 @@
+-        }
++        } else if w.motor_watch { w.motor_history.push((w.time,p,13)); }
+@@ -63,0 +65,2 @@
++    if w.log_writes { println!("P {} {} {} {} {:?} {} {}",w.time,p.x,p.y,p.z,facing,b0,extend as u8); }
++    if w.motor_watch && extend!=(b0==0) {w.motor_history.push((w.time,p,8+b0 as u8));}
+@@ -72,0 +76 @@
++            if w.motor_watch{w.motor_history.push((w.time,p,12));}
+@@ -74,0 +79 @@
++        if w.motor_watch{w.motor_history.push((w.time,p,4));}
+@@ -82,0 +88 @@
++        if w.motor_watch{w.motor_history.push((w.time,p,4+b0 as u8));}
+@@ -166,0 +173 @@
++        if w.motor_watch { w.transfers.push((piston,q,dest,shapes[i],extending)); }
+--- a/crates/redsim/src/world.rs
++++ b/crates/redsim/src/world.rs
+@@ -221,0 +222,3 @@
++    pub motor_watch: bool,
++    pub motor_history: Vec<(i64,BlockPos,u8)>,
++    pub transfers: Vec<(BlockPos,BlockPos,BlockPos,Block,bool)>,
+@@ -461,0 +465,2 @@
++            motor_watch:false,
++            motor_history:vec![], transfers:vec![],
+@@ -873,0 +879 @@
++                if self.log_writes && old!=s {println!("W {} {} {} {} {} {}",self.time,p.x,p.y,p.z,old,s);}
+@@ -1332,0 +1339,2 @@
++        if self.log_writes{println!("A {} {} {} {} {:?} {} {}",self.time,pos.x,pos.y,pos.z,kind,a,b);}
++        if self.motor_watch && matches!(kind,Kind::Piston(_)){self.motor_history.push((self.time,pos,a as u8));}
