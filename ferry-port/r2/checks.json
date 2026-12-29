@@ -1,0 +1,67 @@
+{
+  "name": "Ferry Port R2",
+  "edition": "Java 26.3",
+  "file": "Ferry-Port-54-R2-Direct-Java26.3.litematic",
+  "sha256": "6fc80f3e10b65f552699cfc5abd1b4506b93d35dba31e2e178793e32d8f271c4",
+  "moving_envelope_excluding_lever": [
+    6,
+    9,
+    1
+  ],
+  "materials_excluding_lever": {
+    "cobblestone_wall": 1,
+    "sticky_piston": 12,
+    "observer": 12,
+    "redstone_lamp": 2,
+    "dropper": 2,
+    "redstone_wire": 1,
+    "quartz_block": 11,
+    "repeater": 3
+  },
+  "lever_gt": {
+    "closed": 36,
+    "closed_settled": 42,
+    "open": 42,
+    "open_settled": 44
+  },
+  "dedicated_server": {
+    "server_jar_sha256": "d052f14d7a173734fba553711e5b570162e2f2a313267ee31a21b975a679be64",
+    "survival_placements": 45,
+    "fixture_setup": "Items, standing positions, temporary supports",
+    "click_checks": 48,
+    "states_after_placement": [
+      "open",
+      "closed",
+      "open",
+      "closed",
+      "open"
+    ],
+    "Direct_cycles": 3,
+    "Repeater_cycles": 3
+  },
+  "server_classes": {
+    "rotations": [
+      0,
+      90,
+      180,
+      270
+    ],
+    "mirrors": [
+      false,
+      true
+    ],
+    "placement_grid": "x and z from -8 through 7 at sampled heights",
+    "inputs": {
+      "Direct": {
+        "grid_passes": 2048,
+        "sampled_wire_order_passes": 480,
+        "cycles_per_transform_with_reload": 64
+      },
+      "Repeater": {
+        "grid_passes": 2048,
+        "sampled_wire_order_passes": 480,
+        "cycles_per_transform_with_reload": 64
+      }
+    }
+  }
+}
